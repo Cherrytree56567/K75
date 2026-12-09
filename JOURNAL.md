@@ -1,0 +1,32 @@
+---
+title: "K75 Keyboard"
+github: "https://github.com/Cherrytree56567/K75"
+description: "A simple RGB Keyboard with opensource QMK firmware with hotswap switches."
+created_at: "2026-12-08"
+total_time: "55m"
+---
+
+# December 8, 2026: Schematic - Made the Switches + Diodes
+<!-- fabricate:entry 5174 -->
+
+I really wanted to build a keyboard since the last keyboard I made took like 2 years for me to actually build, and in the end it didn't work. I'm not sure if that was due to one of the components getting fried, or if I just something wrong, so I decided to retry. This time, I already have all the switches, key caps, hot-swap switches, stabilizers and dampening foam so all I need is a board. This time, I decided to add RGB and not add a really confusing USB hub to it for no reason. I haven't made a keyboard in a long time, so I just ended up watching the first few mins of the Scotto Keebs tutorial and then making my own.
+
+![](https://fabricate.hackclub-assets.com/d9fe722a7a76639e064f91f78c2cdbb6e7110f5b2664c57a3075083a3199f8bb/video-mp4/original-793105075edf649c47379acd2cf1e775.mp4)
+
+Timelapse: https://lapse.hackclub.com/timelapse/slOM96LTSgwm
+
+**Total time spent: 25m**
+
+# December 9, 2026: Schematic - Added the RGB LEDs
+<!-- fabricate:entry 5571 -->
+
+So, I had no idea abt how to design these leds and how to even power them, so I asked around slack, and this is what I learnt:
+ - USB Type-C provides 5V1A by default, but more can be requested if you use USB PD, but it'll make things waay more complicated.
+ - Since the LED's need 5V, they can be connected directly to the Type C port, and then a voltage transformer can be used to step down 5V to 3V3 for the RPI 2040.
+ - Even though the LED's will require more than 1A (abt 2A to 4A) at max brightness, it prob won't need more than 1A since its pretty bright even at 1A.
+So far tho, I've only added the LEDs to the Sheet and stuff which only took abt 30mins, but next, i'll be working on the MCU which is going to be really interesting. For the MCU, I'm going to use the RP2040 and I'm going to be following the [Forge Tutorial](https://forge.hackclub.com/home?guide=devboard).
+Also, thanks to @/Cybdo, @/Aarav J and @/Jupiter who helped answer my hw questions.
+
+Timelapse: https://lapse.hackclub.com/timelapse/xTIvvi1A_3i8
+
+**Total time spent: 30m**
