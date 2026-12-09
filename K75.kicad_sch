@@ -16827,6 +16827,51 @@
 			)
 		)
 	)
+	(sheet
+		(at 156.21 106.68)
+		(size 127 57.15)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4fc70cff-b2a1-49a1-afd1-e240d9999a25")
+		(property "Sheetname" "LED Sheet"
+			(at 157.226 109.728 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Led Sheet.kicad_sch"
+			(at 156.718 161.036 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "K75"
+				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7"
+					(page "2")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")

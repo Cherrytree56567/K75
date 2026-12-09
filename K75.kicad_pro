@@ -648,13 +648,17 @@
         "uuid": "957c80d5-5253-4777-a2c9-a2f7819ee8b7"
       }
     ],
-    "used_designators": "PgDown1,V1,M1,C1,/1,\\,1,Y1,R1,N1,\\-1,Q1,.1,I1,T1,\\\\1,Z1,W1,[1,P1,~1,X1,rshift1-2,tab1,_10-19,E1,lshift1,S1-4,backspace1,]1,F4-24,O1,D1-83,Esc1,Del1,B1,+1,U1,SW1",
+    "used_designators": "S1,J1,K1,G1,caps1,;1,Y1,U1,end1,tab1,'1,R1,\\-1,Q1,I1,\\\\1,T1,L1,PgDown1,A1,W1,#PWR1-174,[1,P1,Backspace1,~1,H1,E1,PgUp1,_10-19,+1,enter1,Home1,F13-24,D84-86,O1,Del1,]1,Esc1-2",
     "variants": []
   },
   "sheets": [
     [
       "957c80d5-5253-4777-a2c9-a2f7819ee8b7",
       "K75"
+    ],
+    [
+      "4fc70cff-b2a1-49a1-afd1-e240d9999a25",
+      "LED Sheet"
     ]
   ],
   "text_variables": {},
