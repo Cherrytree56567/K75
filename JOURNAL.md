@@ -3,7 +3,7 @@ title: "K75 Keyboard"
 github: "https://github.com/Cherrytree56567/K75"
 description: "A simple RGB Keyboard with opensource QMK firmware with hotswap switches."
 created_at: "2026-12-08"
-total_time: "1h 37m"
+total_time: "2h 25m"
 ---
 
 # December 8, 2026: Schematic - Made the Switches + Diodes
@@ -48,3 +48,27 @@ Today, I was designing the MCU part of the keyboard, and while I was looking at 
 Timelapse: https://lapse.hackclub.com/timelapse/k7P6-_z7SABA
 
 **Total time spent: 42m**
+
+# December 10, 2026 (entry 2): Schematic - Designing the MCU
+<!-- fabricate:entry 5709 -->
+
+So I continued following the Forge Tutorial, and while I was following it, KiCad was bugging out, so I restarted KiCad, but after a while, when I tried to stop the lapse, it stopped tracking since I had restarted KiCad, so I lost a bit of time. Anyways, I did finish off the MCU which wasn't too difficult, and I learnt that:
+ - The RP2040 uses SPI which uses a master and slave system
+ - The RP2040 doesn't have a built in flash nor a built in crystal
+ - The flash chip uses SPI
+ - Decoupling helps stabilise voltage
+Anyways, next, I'll be adding haptic feedback to it and maybe I'll think of more things to add.
+
+Timelapse: https://lapse.hackclub.com/timelapse/Lti9UN_dgyIt
+Timelapse: https://lapse.hackclub.com/timelapse/Mk-XoKBebdBc
+
+**Total time spent: 30m**
+
+# December 10, 2026 (entry 3): Schematic - Fixing the schematic
+<!-- fabricate:entry 5715 -->
+
+So I just ran the ERC, and it give me a bunch of naming errors and stuff, so I decided to just go and fix those. I didn't really do too much and majority of the time was just dealing with ERC. I did decide to abandon the haptics thing, bc that would be waay too complicated and I added a button for RUN on the RP2040.
+
+Timelapse: https://lapse.hackclub.com/timelapse/fddi6cPDqfAM
+
+**Total time spent: 18m**
