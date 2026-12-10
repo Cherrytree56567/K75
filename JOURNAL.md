@@ -3,7 +3,7 @@ title: "K75 Keyboard"
 github: "https://github.com/Cherrytree56567/K75"
 description: "A simple RGB Keyboard with opensource QMK firmware with hotswap switches."
 created_at: "2026-12-08"
-total_time: "55m"
+total_time: "1h 37m"
 ---
 
 # December 8, 2026: Schematic - Made the Switches + Diodes
@@ -24,9 +24,27 @@ So, I had no idea abt how to design these leds and how to even power them, so I 
  - USB Type-C provides 5V1A by default, but more can be requested if you use USB PD, but it'll make things waay more complicated.
  - Since the LED's need 5V, they can be connected directly to the Type C port, and then a voltage transformer can be used to step down 5V to 3V3 for the RPI 2040.
  - Even though the LED's will require more than 1A (abt 2A to 4A) at max brightness, it prob won't need more than 1A since its pretty bright even at 1A.
+
 So far tho, I've only added the LEDs to the Sheet and stuff which only took abt 30mins, but next, i'll be working on the MCU which is going to be really interesting. For the MCU, I'm going to use the RP2040 and I'm going to be following the [Forge Tutorial](https://forge.hackclub.com/home?guide=devboard).
+
 Also, thanks to @/Cybdo, @/Aarav J and @/Jupiter who helped answer my hw questions.
 
 Timelapse: https://lapse.hackclub.com/timelapse/xTIvvi1A_3i8
 
 **Total time spent: 30m**
+
+# December 10, 2026: Schematic - Fixing Labels + Designing MCU
+<!-- fabricate:entry 5685 -->
+
+Today, I was designing the MCU part of the keyboard, and while I was looking at the forge docs, I noticed that they were using these special boxed type of labels in KiCad (called global labels) and I was using the underlined labels, which I thought was just a newer version of those global labels. Turn out, they're not the same. So I had to go back and remove all the other labels and replace them with the global labels. I also learnt a lot from the Forge Tutorial:
+ - An MCU consists of power, crystal, flash, decoupling, etc
+ - An MCU needs to convert 5V power to 3V3 using a Voltage Regulator
+ - The MCU uses decoupling capacitors to provide a steady stream of electricity for the 1V and 3V3 power
+ - The Type-C port requires 5.1K pull down resistors to recieve power
+ - Global Labels can be bi-directional
+
+![](https://fabricate.hackclub-assets.com/b9100fd80e87e856a12cbd3085879beb3928be4afb3a9466075bc443139a06b4/image-png/image.png)
+
+Timelapse: https://lapse.hackclub.com/timelapse/k7P6-_z7SABA
+
+**Total time spent: 42m**
