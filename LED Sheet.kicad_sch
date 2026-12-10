@@ -551,7 +551,7 @@
 		)
 		(uuid "59d7cf81-9079-41a5-8881-e10006f8d3dd")
 	)
-	(text "Keyboard LEDs -  SK6812 MINI-E"
+	(text "Keyboard LEDs - SK6812 MINI-E"
 		(exclude_from_sim no)
 		(at 16.764 18.542 0)
 		(effects
@@ -561,6 +561,10 @@
 			(justify left)
 		)
 		(uuid "dd62256b-f8b9-4a13-ba3a-31b22847d323")
+	)
+	(no_connect
+		(at 240.03 151.13)
+		(uuid "d63c0820-2013-4344-9f10-07137a92b79a")
 	)
 	(wire
 		(pts
@@ -699,30 +703,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "LEDOUT"
-		(shape input)
-		(at 240.03 151.13 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4358c7c2-44d4-4a78-993d-63a303dc4f7a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 250.0909 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
