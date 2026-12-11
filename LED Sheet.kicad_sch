@@ -1092,7 +1092,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "02c96edf-5e6f-4664-9564-28ccec90e7f7")
-		(property "Reference" "LED_~1"
+		(property "Reference" "L16"
 			(at 29.464 48.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1114,7 +1114,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 35.56 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -1164,7 +1164,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_~1")
+					(reference "L16")
 					(unit 1)
 				)
 			)
@@ -1181,7 +1181,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "07ede9e5-599f-4eb3-ba40-688fa1e06a59")
-		(property "Reference" "LED_rwin1"
+		(property "Reference" "L82"
 			(at 166.116 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1203,7 +1203,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 172.72 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -1253,7 +1253,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_rwin1")
+					(reference "L82")
 					(unit 1)
 				)
 			)
@@ -1809,7 +1809,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0a6b6c4c-98a2-4af2-a621-0b1e3430b007")
-		(property "Reference" "LED_O1"
+		(property "Reference" "L40"
 			(at 166.116 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1831,7 +1831,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 172.72 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1881,7 +1881,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_O1")
+					(reference "L40")
 					(unit 1)
 				)
 			)
@@ -1975,7 +1975,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0ba84685-f9ad-4550-94e7-8aa08d99f24c")
-		(property "Reference" "LED_P1"
+		(property "Reference" "L41"
 			(at 181.864 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1997,7 +1997,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 187.96 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2047,7 +2047,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_P1")
+					(reference "L41")
 					(unit 1)
 				)
 			)
@@ -2218,7 +2218,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "119f29ac-2e88-44d2-bc19-14b0f4608de5")
-		(property "Reference" "LED_J1"
+		(property "Reference" "L53"
 			(at 136.144 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2240,7 +2240,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 142.24 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -2290,7 +2290,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_J1")
+					(reference "L53")
 					(unit 1)
 				)
 			)
@@ -2384,7 +2384,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1426f39d-2b2f-4247-9b24-cc8f55e47bbf")
-		(property "Reference" "LED_V1"
+		(property "Reference" "L64"
 			(at 90.678 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2406,7 +2406,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 96.52 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -2456,7 +2456,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_V1")
+					(reference "L64")
 					(unit 1)
 				)
 			)
@@ -2550,7 +2550,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1702c8e1-5fb0-44bb-bac3-4abaf2c05f91")
-		(property "Reference" "LED_Home1"
+		(property "Reference" "L15"
 			(at 242.316 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2572,7 +2572,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 248.92 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -2622,7 +2622,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_Home1")
+					(reference "L15")
 					(unit 1)
 				)
 			)
@@ -2793,7 +2793,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "191aea63-ee47-4e54-a8b9-1553f7725c43")
-		(property "Reference" "LED_F10"
+		(property "Reference" "L10"
 			(at 166.116 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2815,7 +2815,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 172.72 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -2865,7 +2865,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_F10")
+					(reference "L10")
 					(unit 1)
 				)
 			)
@@ -2959,7 +2959,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1c7c96ef-c31f-43d3-9766-73688b5b37f0")
-		(property "Reference" "LED_;1"
+		(property "Reference" "L56"
 			(at 181.864 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2981,7 +2981,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 187.96 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -3031,7 +3031,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_;1")
+					(reference "L56")
 					(unit 1)
 				)
 			)
@@ -3125,7 +3125,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1e2062ca-43d6-4034-a5ff-c566c1b296ea")
-		(property "Reference" "LED_F5"
+		(property "Reference" "L50"
 			(at 90.678 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3147,7 +3147,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 96.52 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -3197,7 +3197,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_F5")
+					(reference "L50")
 					(unit 1)
 				)
 			)
@@ -3214,7 +3214,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ee143cf-6d06-4915-9f21-78d4b2c7955b")
-		(property "Reference" "LED_F1"
+		(property "Reference" "L2"
 			(at 44.196 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3236,7 +3236,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 50.8 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -3286,7 +3286,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_F1")
+					(reference "L2")
 					(unit 1)
 				)
 			)
@@ -3303,7 +3303,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1f8c061b-837a-44c5-b1fb-e91b8147f20b")
-		(property "Reference" "LED_F12"
+		(property "Reference" "L12"
 			(at 196.596 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3325,7 +3325,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 203.2 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -3375,7 +3375,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_F12")
+					(reference "L12")
 					(unit 1)
 				)
 			)
@@ -3469,7 +3469,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "21d8e487-9a21-41f6-b406-4e4d8dad17f7")
-		(property "Reference" "LED_G1"
+		(property "Reference" "L51"
 			(at 105.664 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3491,7 +3491,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 111.76 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -3541,7 +3541,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_G1")
+					(reference "L51")
 					(unit 1)
 				)
 			)
@@ -3558,7 +3558,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "239cca4c-8e80-4eaa-a4d3-ba0f68e7f4f4")
-		(property "Reference" "LED_F13"
+		(property "Reference" "L13"
 			(at 211.836 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3580,7 +3580,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 218.44 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -3630,7 +3630,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_F13")
+					(reference "L13")
 					(unit 1)
 				)
 			)
@@ -3724,7 +3724,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "24c9b507-da5b-4f78-8f11-5941acd1d507")
-		(property "Reference" "LED_PgDn1"
+		(property "Reference" "L45"
 			(at 242.57 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3746,7 +3746,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 248.92 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3796,7 +3796,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_PgDn1")
+					(reference "L45")
 					(unit 1)
 				)
 			)
@@ -4275,7 +4275,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b83b228-fc80-45ea-98b1-c4889c97bd50")
-		(property "Reference" "LED_F11"
+		(property "Reference" "L11"
 			(at 181.356 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4297,7 +4297,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 187.96 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -4347,7 +4347,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_F11")
+					(reference "L11")
 					(unit 1)
 				)
 			)
@@ -4595,7 +4595,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e08f961-5647-420b-a8bc-0334a2c83d75")
-		(property "Reference" "LED_'1"
+		(property "Reference" "L57"
 			(at 197.104 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4617,7 +4617,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 203.2 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -4667,7 +4667,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_'1")
+					(reference "L57")
 					(unit 1)
 				)
 			)
@@ -5069,7 +5069,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "36d4923e-a9e1-4aee-bc9f-6e1b802daa0f")
-		(property "Reference" "LED_lalt1"
+		(property "Reference" "L75"
 			(at 59.944 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5091,7 +5091,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 66.04 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -5141,7 +5141,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_lalt1")
+					(reference "L75")
 					(unit 1)
 				)
 			)
@@ -5235,7 +5235,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "37f79e80-d927-45c0-9c59-7461ae814add")
-		(property "Reference" "LED_F4"
+		(property "Reference" "L5"
 			(at 89.916 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5257,7 +5257,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 96.52 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5307,7 +5307,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_F4")
+					(reference "L5")
 					(unit 1)
 				)
 			)
@@ -5401,7 +5401,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a2e9e16-d92c-426c-b7b6-f6e3ec5a64af")
-		(property "Reference" "LED_space4"
+		(property "Reference" "L80"
 			(at 136.144 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5423,7 +5423,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 142.24 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -5473,7 +5473,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_space4")
+					(reference "L80")
 					(unit 1)
 				)
 			)
@@ -5644,7 +5644,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3c8f7814-8eae-48be-9925-dd8c082bfb24")
-		(property "Reference" "LED_rshift1"
+		(property "Reference" "L71"
 			(at 197.104 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5666,7 +5666,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 203.2 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -5716,7 +5716,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_rshift1")
+					(reference "L71")
 					(unit 1)
 				)
 			)
@@ -5887,7 +5887,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3eb6e889-a3f1-4204-b086-be11707c96d2")
-		(property "Reference" "LED_S1"
+		(property "Reference" "L48"
 			(at 59.944 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5909,7 +5909,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 66.04 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -5959,7 +5959,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_S1")
+					(reference "L48")
 					(unit 1)
 				)
 			)
@@ -6438,7 +6438,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "44303047-a9ae-4820-8cea-11664b83aae8")
-		(property "Reference" "LED_Z1"
+		(property "Reference" "L61"
 			(at 44.704 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6460,7 +6460,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 50.8 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -6510,7 +6510,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_Z1")
+					(reference "L61")
 					(unit 1)
 				)
 			)
@@ -6527,7 +6527,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "46fdbb36-af66-4120-8718-b31bdbefa203")
-		(property "Reference" "LED_U1"
+		(property "Reference" "L38"
 			(at 136.144 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6549,7 +6549,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 142.24 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -6599,7 +6599,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_U1")
+					(reference "L38")
 					(unit 1)
 				)
 			)
@@ -6616,7 +6616,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4717bb80-21e9-4cae-95e6-b6405665443c")
-		(property "Reference" "LED_enter1"
+		(property "Reference" "L58"
 			(at 212.09 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6638,7 +6638,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 218.44 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -6688,7 +6688,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_enter1")
+					(reference "L58")
 					(unit 1)
 				)
 			)
@@ -6705,7 +6705,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "476dbaf4-63d8-4c98-b924-188acced20eb")
-		(property "Reference" "LED_F8"
+		(property "Reference" "L8"
 			(at 135.636 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6727,7 +6727,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 142.24 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6777,7 +6777,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_F8")
+					(reference "L8")
 					(unit 1)
 				)
 			)
@@ -6794,7 +6794,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "48122924-83aa-4c1c-80e7-e10a43618d12")
-		(property "Reference" "LED_lfn1"
+		(property "Reference" "L76"
 			(at 75.184 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6816,7 +6816,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 81.28 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -6866,7 +6866,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_lfn1")
+					(reference "L76")
 					(unit 1)
 				)
 			)
@@ -6883,7 +6883,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "48383cd7-c762-4a27-b8dd-abe20e5f742b")
-		(property "Reference" "LED_[1"
+		(property "Reference" "L42"
 			(at 197.104 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6905,7 +6905,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 203.2 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -6955,7 +6955,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_[1")
+					(reference "L42")
 					(unit 1)
 				)
 			)
@@ -7588,7 +7588,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "509e0efb-24ae-47e7-ae83-ba878e8d2fea")
-		(property "Reference" "LED_/1"
+		(property "Reference" "L70"
 			(at 181.864 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7610,7 +7610,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 187.96 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -7660,7 +7660,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_/1")
+					(reference "L70")
 					(unit 1)
 				)
 			)
@@ -7908,7 +7908,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5750a874-c499-4481-b741-0661a2b1121d")
-		(property "Reference" "LED_9"
+		(property "Reference" "L25"
 			(at 166.116 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7930,7 +7930,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 172.72 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -7980,7 +7980,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_9")
+					(reference "L25")
 					(unit 1)
 				)
 			)
@@ -8228,7 +8228,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c2d8402-36c7-4f1a-b277-c85c08dbe4be")
-		(property "Reference" "LED_I1"
+		(property "Reference" "L39"
 			(at 151.13 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8250,7 +8250,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 157.48 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -8300,7 +8300,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_I1")
+					(reference "L39")
 					(unit 1)
 				)
 			)
@@ -8471,7 +8471,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5fde547f-628e-43b6-8eed-a2b1286a28ae")
-		(property "Reference" "LED_PgUp1"
+		(property "Reference" "L30"
 			(at 242.57 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8493,7 +8493,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 248.92 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -8543,7 +8543,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_PgUp1")
+					(reference "L30")
 					(unit 1)
 				)
 			)
@@ -8637,7 +8637,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6283bbf8-ad9e-463b-aea7-ca6fe5a67645")
-		(property "Reference" "LED_B1"
+		(property "Reference" "L65"
 			(at 105.664 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8659,7 +8659,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 111.76 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -8709,7 +8709,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_B1")
+					(reference "L65")
 					(unit 1)
 				)
 			)
@@ -9034,7 +9034,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "66aaa302-7e98-4aa7-9435-4a455e0543c2")
-		(property "Reference" "LED_F3"
+		(property "Reference" "L4"
 			(at 74.676 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9056,7 +9056,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 81.28 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9106,7 +9106,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_F3")
+					(reference "L4")
 					(unit 1)
 				)
 			)
@@ -9277,7 +9277,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "68fae894-66d0-4eef-a06a-4e87eccbd966")
-		(property "Reference" "LED_\\1"
+		(property "Reference" "L44"
 			(at 227.33 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9299,7 +9299,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 233.68 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -9349,7 +9349,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_\\1")
+					(reference "L44")
 					(unit 1)
 				)
 			)
@@ -9597,7 +9597,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6a9074d8-2d25-473e-a5d2-47cfca807682")
-		(property "Reference" "LED_E1"
+		(property "Reference" "L34"
 			(at 75.184 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9619,7 +9619,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 81.28 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -9669,7 +9669,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_E1")
+					(reference "L34")
 					(unit 1)
 				)
 			)
@@ -9840,7 +9840,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d0f93c8-c2f2-42f1-aee0-a3322fcc80c5")
-		(property "Reference" "LED_M1"
+		(property "Reference" "L67"
 			(at 136.144 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9862,7 +9862,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 142.24 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -9912,7 +9912,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_M1")
+					(reference "L67")
 					(unit 1)
 				)
 			)
@@ -9929,7 +9929,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d18734b-7a68-45c6-9744-0a2122d8e3fd")
-		(property "Reference" "LED_lshift1"
+		(property "Reference" "L60"
 			(at 29.464 117.094 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9951,7 +9951,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 35.56 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -10001,7 +10001,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_lshift1")
+					(reference "L60")
 					(unit 1)
 				)
 			)
@@ -10095,7 +10095,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7131a7be-a784-45b2-8df1-eeb30f62aac8")
-		(property "Reference" "LED_]1"
+		(property "Reference" "L43"
 			(at 212.09 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10117,7 +10117,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 218.44 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -10167,7 +10167,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_]1")
+					(reference "L43")
 					(unit 1)
 				)
 			)
@@ -10338,7 +10338,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "75611a80-df70-48be-b6fc-2415bcd9c937")
-		(property "Reference" "LED_11"
+		(property "Reference" "L27"
 			(at 197.104 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10360,7 +10360,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 203.2 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -10410,7 +10410,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_11")
+					(reference "L27")
 					(unit 1)
 				)
 			)
@@ -10427,7 +10427,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "75d87c8e-9f7b-4a8a-b152-4a0655f382b5")
-		(property "Reference" "LED_end1"
+		(property "Reference" "L59"
 			(at 242.57 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10449,7 +10449,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 248.92 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -10499,7 +10499,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_end1")
+					(reference "L59")
 					(unit 1)
 				)
 			)
@@ -10824,7 +10824,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "79cb4d21-63b4-4825-90da-c5cb644addce")
-		(property "Reference" "LED_4"
+		(property "Reference" "L20"
 			(at 90.678 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10846,7 +10846,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 96.52 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -10896,7 +10896,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_4")
+					(reference "L20")
 					(unit 1)
 				)
 			)
@@ -10990,7 +10990,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7a40dd1e-af0e-4e4f-af21-25f2f9fe67ad")
-		(property "Reference" "LED_rctrl1"
+		(property "Reference" "L83"
 			(at 181.864 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11012,7 +11012,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 187.96 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -11062,7 +11062,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_rctrl1")
+					(reference "L83")
 					(unit 1)
 				)
 			)
@@ -11079,7 +11079,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7a5fc746-1a62-4aa0-a0d3-e0fa742af37f")
-		(property "Reference" "LED_C1"
+		(property "Reference" "L63"
 			(at 75.184 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11101,7 +11101,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 81.28 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11151,7 +11151,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_C1")
+					(reference "L63")
 					(unit 1)
 				)
 			)
@@ -11245,7 +11245,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7dc4e33b-4afe-462f-ab9a-e909213930f3")
-		(property "Reference" "LED_L1"
+		(property "Reference" "L55"
 			(at 166.116 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11267,7 +11267,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 172.72 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -11317,7 +11317,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_L1")
+					(reference "L55")
 					(unit 1)
 				)
 			)
@@ -11411,7 +11411,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ea8dc60-9bc0-4a36-b21d-1732fef8dd99")
-		(property "Reference" "LED_caps1"
+		(property "Reference" "L46"
 			(at 29.464 94.234 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11433,7 +11433,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 35.56 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -11483,7 +11483,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_caps1")
+					(reference "L46")
 					(unit 1)
 				)
 			)
@@ -11577,7 +11577,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "82090b8c-7eea-4a22-bbcb-6a2e76dc3aaf")
-		(property "Reference" "LED_tab1"
+		(property "Reference" "L31"
 			(at 29.464 71.374 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11599,7 +11599,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 35.56 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -11649,7 +11649,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_tab1")
+					(reference "L31")
 					(unit 1)
 				)
 			)
@@ -11743,7 +11743,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "841054db-8335-4416-9631-7764b0d015cd")
-		(property "Reference" "LED_,1"
+		(property "Reference" "L68"
 			(at 151.13 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11765,7 +11765,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 157.48 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11815,7 +11815,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_,1")
+					(reference "L68")
 					(unit 1)
 				)
 			)
@@ -11909,7 +11909,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "85b3639a-65f8-4cd7-8189-b9c7a375eb61")
-		(property "Reference" "LED_X1"
+		(property "Reference" "L62"
 			(at 59.944 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11931,7 +11931,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 66.04 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11981,7 +11981,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_X1")
+					(reference "L62")
 					(unit 1)
 				)
 			)
@@ -12075,7 +12075,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "89d26cdc-9cc6-482f-b22f-cb81e38a25d1")
-		(property "Reference" "LED_F2"
+		(property "Reference" "L3"
 			(at 59.436 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12097,7 +12097,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 66.04 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12147,7 +12147,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_F2")
+					(reference "L3")
 					(unit 1)
 				)
 			)
@@ -12164,7 +12164,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8bb6bc37-9e36-4937-81b8-a146a741f28f")
-		(property "Reference" "LED_K1"
+		(property "Reference" "L54"
 			(at 151.13 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12186,7 +12186,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 157.48 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -12236,7 +12236,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_K1")
+					(reference "L54")
 					(unit 1)
 				)
 			)
@@ -12484,7 +12484,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "931e1beb-dada-4e10-b864-8264b040b9b4")
-		(property "Reference" "LED_+1"
+		(property "Reference" "L28"
 			(at 212.09 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12506,7 +12506,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 218.44 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -12556,7 +12556,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_+1")
+					(reference "L28")
 					(unit 1)
 				)
 			)
@@ -12804,7 +12804,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "97022e88-6a8e-48ef-93cb-963323fb1bd7")
-		(property "Reference" "LED_Esc1"
+		(property "Reference" "L1"
 			(at 29.21 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12827,7 +12827,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 35.56 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12877,7 +12877,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_Esc1")
+					(reference "L1")
 					(unit 1)
 				)
 			)
@@ -13125,7 +13125,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b8fed29-ebde-4195-81b4-708d53d7de55")
-		(property "Reference" "LED_5"
+		(property "Reference" "L21"
 			(at 105.664 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13147,7 +13147,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 111.76 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -13197,7 +13197,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_5")
+					(reference "L21")
 					(unit 1)
 				)
 			)
@@ -13214,7 +13214,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9bdefdd3-aa27-4e22-a4e6-42d12cabbfb4")
-		(property "Reference" "LED_space1"
+		(property "Reference" "L77"
 			(at 89.916 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13236,7 +13236,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 96.52 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -13286,7 +13286,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_space1")
+					(reference "L77")
 					(unit 1)
 				)
 			)
@@ -13303,7 +13303,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9be1a3c7-4b9b-4782-9cde-920b5530afac")
-		(property "Reference" "LED_10"
+		(property "Reference" "L26"
 			(at 181.864 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13325,7 +13325,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 187.96 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -13375,7 +13375,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_10")
+					(reference "L26")
 					(unit 1)
 				)
 			)
@@ -13546,7 +13546,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9dfb32c2-8308-4674-84eb-508f7da5cded")
-		(property "Reference" "LED_R1"
+		(property "Reference" "L35"
 			(at 90.678 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13568,7 +13568,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 96.52 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -13618,7 +13618,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_R1")
+					(reference "L35")
 					(unit 1)
 				)
 			)
@@ -13712,7 +13712,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9fd8e318-ecb7-46e4-bdf1-ec2147bd96e3")
-		(property "Reference" "LED_down1"
+		(property "Reference" "L85"
 			(at 212.09 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13734,7 +13734,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 218.44 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -13784,7 +13784,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_down1")
+					(reference "L85")
 					(unit 1)
 				)
 			)
@@ -14340,7 +14340,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9c5f17e-213a-443b-8208-dbe6c4ea42ee")
-		(property "Reference" "LED_7"
+		(property "Reference" "L23"
 			(at 136.144 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14362,7 +14362,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 142.24 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -14412,7 +14412,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_7")
+					(reference "L23")
 					(unit 1)
 				)
 			)
@@ -14506,7 +14506,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ab89b0e7-f6df-428d-96ff-a12f9be15ddd")
-		(property "Reference" "LED_left1"
+		(property "Reference" "L84"
 			(at 197.104 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14528,7 +14528,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 203.2 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -14578,7 +14578,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_left1")
+					(reference "L84")
 					(unit 1)
 				)
 			)
@@ -14672,7 +14672,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af190577-2692-4f3a-aaa4-a70aa6745663")
-		(property "Reference" "LED_lwin1"
+		(property "Reference" "L74"
 			(at 44.704 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14694,7 +14694,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 50.8 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -14744,7 +14744,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_lwin1")
+					(reference "L74")
 					(unit 1)
 				)
 			)
@@ -14838,7 +14838,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af53e689-0339-4cf8-baa2-71a193a2eb82")
-		(property "Reference" "LED_space2"
+		(property "Reference" "L78"
 			(at 105.664 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14860,7 +14860,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 111.76 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -14910,7 +14910,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_space2")
+					(reference "L78")
 					(unit 1)
 				)
 			)
@@ -15620,7 +15620,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b99735c9-6edd-48b2-9693-5df4491c1428")
-		(property "Reference" "LED_W1"
+		(property "Reference" "L33"
 			(at 59.944 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15642,7 +15642,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 66.04 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -15692,7 +15692,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_W1")
+					(reference "L33")
 					(unit 1)
 				)
 			)
@@ -15786,7 +15786,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bafad3ea-632b-4875-936f-e15787769fef")
-		(property "Reference" "LED_F9"
+		(property "Reference" "L9"
 			(at 150.876 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15808,7 +15808,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 157.48 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -15858,7 +15858,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_F9")
+					(reference "L9")
 					(unit 1)
 				)
 			)
@@ -16337,7 +16337,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c80b796b-4df9-4877-b5fb-5c1b7ef02402")
-		(property "Reference" "LED_1"
+		(property "Reference" "L17"
 			(at 44.704 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16359,7 +16359,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 50.8 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -16409,7 +16409,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_1")
+					(reference "L17")
 					(unit 1)
 				)
 			)
@@ -16426,7 +16426,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c827f585-6aa5-428e-97d6-8e89873d15e7")
-		(property "Reference" "LED_Q1"
+		(property "Reference" "L32"
 			(at 44.704 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16448,7 +16448,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 50.8 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -16498,7 +16498,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_Q1")
+					(reference "L32")
 					(unit 1)
 				)
 			)
@@ -16515,7 +16515,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c84c86e6-8c1e-4f1a-b2da-1359462aebc2")
-		(property "Reference" "LED_Y1"
+		(property "Reference" "L37"
 			(at 120.904 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16537,7 +16537,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 127 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -16587,7 +16587,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_Y1")
+					(reference "L37")
 					(unit 1)
 				)
 			)
@@ -16604,7 +16604,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c8c114aa-367e-489d-b1c5-133bb4d9331b")
-		(property "Reference" "LED_T1"
+		(property "Reference" "L36"
 			(at 105.664 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16626,7 +16626,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 111.76 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -16676,7 +16676,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_T1")
+					(reference "L36")
 					(unit 1)
 				)
 			)
@@ -16693,7 +16693,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c8f6ac4e-1909-414d-9109-ac8bd985bc9d")
-		(property "Reference" "LED_F6"
+		(property "Reference" "L6"
 			(at 105.156 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16715,7 +16715,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 111.76 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -16765,7 +16765,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_F6")
+					(reference "L6")
 					(unit 1)
 				)
 			)
@@ -16782,7 +16782,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca49066c-279f-462b-af68-a32f9f574607")
-		(property "Reference" "LED_.1"
+		(property "Reference" "L69"
 			(at 166.116 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16804,7 +16804,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 172.72 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -16854,7 +16854,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_.1")
+					(reference "L69")
 					(unit 1)
 				)
 			)
@@ -17179,7 +17179,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d0ba32e2-0bf8-49b2-80c5-9c8070a29670")
-		(property "Reference" "LED_Bkspc1"
+		(property "Reference" "L29"
 			(at 227.33 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17201,7 +17201,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 233.68 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -17251,7 +17251,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_Bkspc1")
+					(reference "L29")
 					(unit 1)
 				)
 			)
@@ -17884,7 +17884,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d74cc919-fe08-4976-a5c5-69a3d9b71cba")
-		(property "Reference" "LED_H1"
+		(property "Reference" "L52"
 			(at 120.904 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17906,7 +17906,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 127 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -17956,7 +17956,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_H1")
+					(reference "L52")
 					(unit 1)
 				)
 			)
@@ -18281,7 +18281,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dae7f784-93ca-4034-aca3-98707184c962")
-		(property "Reference" "LED_lctrl1"
+		(property "Reference" "L73"
 			(at 29.464 139.954 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18303,7 +18303,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 35.56 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -18353,7 +18353,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_lctrl1")
+					(reference "L73")
 					(unit 1)
 				)
 			)
@@ -18370,7 +18370,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc1933d8-1ec3-442f-be5e-1896c5082444")
-		(property "Reference" "LED_8"
+		(property "Reference" "L24"
 			(at 151.13 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18392,7 +18392,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 157.48 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -18442,7 +18442,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_8")
+					(reference "L24")
 					(unit 1)
 				)
 			)
@@ -18690,7 +18690,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e1762e03-4495-4bb3-8b21-494e3b70d06a")
-		(property "Reference" "LED_Del1"
+		(property "Reference" "L14"
 			(at 227.076 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18712,7 +18712,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 233.68 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -18762,7 +18762,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_Del1")
+					(reference "L14")
 					(unit 1)
 				)
 			)
@@ -18856,7 +18856,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e33084b4-4179-43f2-b780-4f3ca6568c27")
-		(property "Reference" "LED_F7"
+		(property "Reference" "L7"
 			(at 120.396 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18878,7 +18878,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 127 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -18928,7 +18928,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_F7")
+					(reference "L7")
 					(unit 1)
 				)
 			)
@@ -18945,7 +18945,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4120233-d8e2-4592-9a62-7bc8bbb293ad")
-		(property "Reference" "LED_3"
+		(property "Reference" "L19"
 			(at 75.184 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18967,7 +18967,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 81.28 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -19017,7 +19017,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_3")
+					(reference "L19")
 					(unit 1)
 				)
 			)
@@ -19958,7 +19958,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed0431c7-9c77-458f-93fe-b803dca246b1")
-		(property "Reference" "LED_space3"
+		(property "Reference" "L79"
 			(at 120.904 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19980,7 +19980,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 127 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -20030,7 +20030,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_space3")
+					(reference "L79")
 					(unit 1)
 				)
 			)
@@ -20047,7 +20047,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed261e20-6bb6-43e7-bc78-b64fb4046d0a")
-		(property "Reference" "LED_A1"
+		(property "Reference" "L47"
 			(at 44.704 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20069,7 +20069,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 50.8 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -20119,7 +20119,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_A1")
+					(reference "L47")
 					(unit 1)
 				)
 			)
@@ -20213,7 +20213,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ef94653b-2926-4dca-8110-835df2afa68f")
-		(property "Reference" "LED_up1"
+		(property "Reference" "L72"
 			(at 212.09 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20235,7 +20235,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 218.44 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -20285,7 +20285,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_up1")
+					(reference "L72")
 					(unit 1)
 				)
 			)
@@ -20302,7 +20302,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f03c01a1-f804-4e1b-9d1b-6bfcf30732d6")
-		(property "Reference" "LED_right1"
+		(property "Reference" "L86"
 			(at 227.33 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20324,7 +20324,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 233.68 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -20374,7 +20374,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_right1")
+					(reference "L86")
 					(unit 1)
 				)
 			)
@@ -20391,7 +20391,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1591ea2-63fd-436b-ba00-33e0fac57c37")
-		(property "Reference" "LED_2"
+		(property "Reference" "L18"
 			(at 59.944 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20413,7 +20413,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 66.04 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -20463,7 +20463,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_2")
+					(reference "L18")
 					(unit 1)
 				)
 			)
@@ -20480,7 +20480,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f234f714-0938-492f-b78a-3a0e324ce818")
-		(property "Reference" "LED_N1"
+		(property "Reference" "L66"
 			(at 120.904 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20502,7 +20502,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 127 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -20552,7 +20552,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_N1")
+					(reference "L66")
 					(unit 1)
 				)
 			)
@@ -20954,7 +20954,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f852359e-cd31-4526-b727-f147696bf05e")
-		(property "Reference" "LED_ralt1"
+		(property "Reference" "L81"
 			(at 151.13 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20976,7 +20976,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 157.48 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -21026,7 +21026,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_ralt1")
+					(reference "L81")
 					(unit 1)
 				)
 			)
@@ -21043,7 +21043,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f8e74407-48b1-4d42-8f1d-1ad59ad90a79")
-		(property "Reference" "LED_6"
+		(property "Reference" "L22"
 			(at 120.904 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21065,7 +21065,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 127 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -21115,7 +21115,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_6")
+					(reference "L22")
 					(unit 1)
 				)
 			)
@@ -21286,7 +21286,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa2ccbcd-3dab-4e2a-b1e4-db71b96de677")
-		(property "Reference" "LED_D1"
+		(property "Reference" "L49"
 			(at 75.184 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21308,7 +21308,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
 			(at 81.28 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -21358,7 +21358,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED_D1")
+					(reference "L49")
 					(unit 1)
 				)
 			)
