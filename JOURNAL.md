@@ -3,7 +3,7 @@ title: "K75 Keyboard"
 github: "https://github.com/Cherrytree56567/K75"
 description: "A simple RGB Keyboard with opensource QMK firmware with hotswap switches."
 created_at: "2026-12-08"
-total_time: "2h 25m"
+total_time: "4h 49m"
 ---
 
 # December 8, 2026: Schematic - Made the Switches + Diodes
@@ -72,3 +72,23 @@ So I just ran the ERC, and it give me a bunch of naming errors and stuff, so I d
 Timelapse: https://lapse.hackclub.com/timelapse/fddi6cPDqfAM
 
 **Total time spent: 18m**
+
+# December 11, 2026: Schematic - Finding Parts
+<!-- fabricate:entry 5870 -->
+
+I think the hardest part of making the keyboard, is actually just finding parts and stuff. For now, I just followed the Forge Tutorial and used 0402 for 0.1/1uF capacitors and 0603 for the 10uF capacitors. I also realised that its going to be very difficult to assign footprints to my renamed reference switches (it had names like `ESC` and stuff) so I just renamed them back to S1, S2, etc. I had to do the same for the diodes and leds. I also did a bit of research on leds, and I decided to get the SK6812 RGBW 3535 MINI leds, which are supposed to be pretty small and really bright. I had a few issues, like deciding weather I should use 0402 or 0603 for 15pF capacitors, but I figured out, that you need to use 0402, so I just ended up using that.
+
+Timelapse: https://lapse.hackclub.com/timelapse/uXcGTin0PilT
+
+**Total time spent: 36m**
+
+# December 11, 2026 (entry 2): PCB - Placing + Routing Components
+<!-- fabricate:entry 5881 -->
+
+So, I started on the pcb side, and as I was importing everything into the PCB sheet, I noticed some warnings complaining about missing pins for the led part, and when I had a look, I noticed that the RGBW MINI and the MINI-E leds were different, so I just exported the RGBW MINI symbol and modified it to be pretty much the same symbol as the MINI-E one, and then replaced all the Mini-E ones. That seemed to work. After that tho, I had to place all the switches and route them, as well as the diodes. I got up to placing the first few leds, so hopefully tmrw, I'll be able to finish the leds off. This is probably going to be my longest devlog. Anyways, I also had to figure out which Unit each switch had to be. For this, I just ended up using some random ansi unit table which seemed to work well.
+
+![](https://fabricate.hackclub-assets.com/074c1c383058098866f80e4d81a241eeb8bacf79954ca81c5e7f36c5e5dd9363/image-png/image.png)
+
+Timelapse: https://lapse.hackclub.com/timelapse/QI8BWSBI6tzX
+
+**Total time spent: 1h 48m**
