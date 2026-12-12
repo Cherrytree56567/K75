@@ -19,8 +19,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "LED1"
-				(at -2.794 -4.064 0)
+			(property "Reference" "LED"
+				(at -3.048 -4.064 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -30,10 +30,9 @@
 				)
 			)
 			(property "Value" "SK6812MINIRGBW-WS-P6-A"
-				(at 0 7.62 0)
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -129,7 +128,7 @@
 						(type background)
 					)
 				)
-				(pin unspecified line
+				(pin no_connect line
 					(at -7.62 2.54 0)
 					(length 2.54)
 					(hide yes)
@@ -525,27 +524,67 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 128.27) (xy 255.27 128.27)
+			(xy 255.27 59.69) (xy 240.03 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "241f0d53-a46e-49c6-85da-72e2baa1b792")
+		(uuid "2bfa4cda-f8a7-4a0a-b51e-9a916424e466")
 	)
 	(wire
 		(pts
-			(xy 224.79 105.41) (xy 240.03 105.41)
+			(xy 72.39 151.13) (xy 87.63 151.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6f78f4a6-6c66-4042-bf4e-28c6c44e215f")
+		(uuid "401cc76c-eac6-49eb-9e35-92754466a8ea")
+	)
+	(wire
+		(pts
+			(xy 224.79 105.41) (xy 255.27 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7033ad66-a35a-4bf4-91dc-04c0a8a43cb2")
+	)
+	(wire
+		(pts
+			(xy 240.03 128.27) (xy 270.51 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bc76a16-bf26-400d-9b74-9df4096b0c9b")
+	)
+	(wire
+		(pts
+			(xy 255.27 82.55) (xy 240.03 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac1db511-991a-4e43-9cef-529e3bd8956e")
+	)
+	(wire
+		(pts
+			(xy 102.87 151.13) (xy 118.11 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3ce159f-5fb2-4020-80c6-623718d7feab")
 	)
 	(global_label "ROW2_LED"
 		(shape input)
-		(at 255.27 82.55 0)
+		(at 270.51 82.55 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -555,7 +594,7 @@
 		)
 		(uuid "0bcb3e98-97a5-4328-9247-0dee9b3674f8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 267.9313 82.55 0)
+			(at 283.1713 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -569,7 +608,7 @@
 	)
 	(global_label "ROW3_LED"
 		(shape input)
-		(at 255.27 105.41 0)
+		(at 270.51 105.41 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -579,7 +618,7 @@
 		)
 		(uuid "0e937780-6e77-4993-ba3e-613051e3a518")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 267.9313 105.41 0)
+			(at 283.1713 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -689,7 +728,7 @@
 	)
 	(global_label "ROW0_LED"
 		(shape input)
-		(at 255.27 35.56 0)
+		(at 270.51 35.56 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -699,7 +738,7 @@
 		)
 		(uuid "559699eb-46cc-4c49-8ee8-a705ce12e887")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 267.9313 35.56 0)
+			(at 283.1713 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -737,7 +776,7 @@
 	)
 	(global_label "ROW4_LED"
 		(shape input)
-		(at 255.27 128.27 0)
+		(at 270.51 128.27 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -747,7 +786,7 @@
 		)
 		(uuid "afe2f246-51a0-4ae1-ab6e-e823e6279a63")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 267.9313 128.27 0)
+			(at 283.1713 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -785,7 +824,7 @@
 	)
 	(global_label "ROW1_LED"
 		(shape input)
-		(at 255.27 59.69 0)
+		(at 270.51 59.69 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -795,7 +834,7 @@
 		)
 		(uuid "ed013533-dce9-499f-8801-4bc00c552e4d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 267.9313 59.69 0)
+			(at 283.1713 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1049,7 +1088,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "03eeec16-1140-40f2-9ec4-ac49b57cdbd1")
-		(property "Reference" "LED75"
+		(property "Reference" "LED77"
 			(at 61.976 155.194 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1157,7 +1196,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED75")
+					(reference "LED77")
 					(unit 1)
 				)
 			)
@@ -1283,6 +1322,83 @@
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
 					(reference "LED2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 232.41 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07d9ce12-463a-4c40-9329-30a67bd9753c")
+		(property "Reference" "#PWR0152"
+			(at 232.41 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 235.204 135.128 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 232.41 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 232.41 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a51954a0-85d3-4755-9e47-b63c5e7767cd")
+		)
+		(instances
+			(project "K75"
+				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
+					(reference "#PWR0152")
 					(unit 1)
 				)
 			)
@@ -2040,7 +2156,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d7cd65a-0bfd-457e-b00e-38d160c95068")
-		(property "Reference" "LED47"
+		(property "Reference" "LED48"
 			(at 46.736 109.474 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2148,7 +2264,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED47")
+					(reference "LED48")
 					(unit 1)
 				)
 			)
@@ -2232,8 +2348,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 232.41 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0ebb9c4c-8ed7-4915-a536-0259556a5d1a")
+		(property "Reference" "#PWR0151"
+			(at 232.41 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 234.95 121.412 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 232.41 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 232.41 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a38e2757-1689-4e5e-ae4e-b65ec0661b1c")
+		)
+		(instances
+			(project "K75"
+				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
+					(reference "#PWR0151")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "easyeda2kicad:SK6812MINIRGBW-WS-P6-A")
-		(at 247.65 59.69 0)
+		(at 262.89 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2242,8 +2435,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1025782a-4fbc-4a94-a5f1-84a81ee0e06d")
-		(property "Reference" "LED30"
-			(at 244.856 63.754 0)
+		(property "Reference" "LED31"
+			(at 260.096 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2253,7 +2446,7 @@
 			)
 		)
 		(property "Value" "SK6812MINIRGBW-WS-P6-A"
-			(at 247.65 52.07 0)
+			(at 262.89 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2264,7 +2457,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
-			(at 247.65 69.85 0)
+			(at 262.89 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2275,7 +2468,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C7423106.pdf"
-			(at 247.65 72.39 0)
+			(at 262.89 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2286,7 +2479,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 247.65 59.69 0)
+			(at 262.89 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2297,7 +2490,7 @@
 			)
 		)
 		(property "Manufacturer" "OPSCO(欧思科)"
-			(at 247.65 74.93 0)
+			(at 262.89 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2308,7 +2501,7 @@
 			)
 		)
 		(property "MPN" "SK6812MINIRGBW-WS-P6-A"
-			(at 247.65 77.47 0)
+			(at 262.89 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2319,7 +2512,7 @@
 			)
 		)
 		(property "LCSC Part" "C7423106"
-			(at 247.65 80.01 0)
+			(at 262.89 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2350,7 +2543,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED30")
+					(reference "LED31")
 					(unit 1)
 				)
 			)
@@ -2367,7 +2560,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "10553eef-68d1-4613-99ea-e1c93fe11c27")
-		(property "Reference" "LED64"
+		(property "Reference" "LED65"
 			(at 92.456 132.334 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2475,7 +2668,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED64")
+					(reference "LED65")
 					(unit 1)
 				)
 			)
@@ -2569,7 +2762,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "12c272aa-6d98-4ab7-9690-d28e90188ca7")
-		(property "Reference" "LED24"
+		(property "Reference" "LED25"
 			(at 153.416 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2677,7 +2870,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED24")
+					(reference "LED25")
 					(unit 1)
 				)
 			)
@@ -2694,7 +2887,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "12d25469-b851-4ac3-85cb-9618e1951548")
-		(property "Reference" "LED39"
+		(property "Reference" "LED40"
 			(at 153.416 86.614 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2802,7 +2995,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED39")
+					(reference "LED40")
 					(unit 1)
 				)
 			)
@@ -2896,7 +3089,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "165fea2d-89e4-481b-aa2f-19155c952de8")
-		(property "Reference" "LED62"
+		(property "Reference" "LED63"
 			(at 61.976 132.334 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3004,7 +3197,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED62")
+					(reference "LED63")
 					(unit 1)
 				)
 			)
@@ -3021,7 +3214,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "16eb23c4-3ece-45db-aa63-2ebcf60006d6")
-		(property "Reference" "LED16"
+		(property "Reference" "LED17"
 			(at 31.496 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3129,7 +3322,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED16")
+					(reference "LED17")
 					(unit 1)
 				)
 			)
@@ -3146,7 +3339,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "16f08544-3b1d-4905-a771-68892acb8658")
-		(property "Reference" "LED22"
+		(property "Reference" "LED23"
 			(at 122.936 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3254,7 +3447,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED22")
+					(reference "LED23")
 					(unit 1)
 				)
 			)
@@ -3563,6 +3756,83 @@
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
 					(reference "#PWR067")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 262.89 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2041e5bf-a8e2-41d0-bdff-ccb314e26ffb")
+		(property "Reference" "#PWR0156"
+			(at 262.89 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 265.684 42.418 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 262.89 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 262.89 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "38efa161-b6e1-432a-b9b5-2562394f1698")
+		)
+		(instances
+			(project "K75"
+				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
+					(reference "#PWR0156")
 					(unit 1)
 				)
 			)
@@ -3887,7 +4157,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2781c2c5-14e0-4c6a-bf33-2caafa2029ac")
-		(property "Reference" "LED25"
+		(property "Reference" "LED26"
 			(at 168.656 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3995,7 +4265,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED25")
+					(reference "LED26")
 					(unit 1)
 				)
 			)
@@ -4397,7 +4667,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2d116053-f030-4d47-bdb2-f1fd732975a4")
-		(property "Reference" "LED34"
+		(property "Reference" "LED35"
 			(at 77.216 86.614 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4505,7 +4775,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED34")
+					(reference "LED35")
 					(unit 1)
 				)
 			)
@@ -4830,7 +5100,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f8fb500-b5db-4ebf-87d6-13384eee51cd")
-		(property "Reference" "LED53"
+		(property "Reference" "LED54"
 			(at 138.176 109.474 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4938,7 +5208,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED53")
+					(reference "LED54")
 					(unit 1)
 				)
 			)
@@ -5311,7 +5581,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3485e245-2f12-403e-b2a2-d92e2643cd49")
-		(property "Reference" "LED40"
+		(property "Reference" "LED41"
 			(at 168.656 86.614 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5419,132 +5689,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "easyeda2kicad:SK6812MINIRGBW-WS-P6-A")
-		(at 110.49 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "35289150-8e27-4168-8864-9d9ef821a3c4")
-		(property "Reference" "LED78"
-			(at 107.696 155.194 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SK6812MINIRGBW-WS-P6-A"
-			(at 110.49 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
-			(at 110.49 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C7423106.pdf"
-			(at 110.49 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 110.49 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "OPSCO(欧思科)"
-			(at 110.49 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SK6812MINIRGBW-WS-P6-A"
-			(at 110.49 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C7423106"
-			(at 110.49 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "bb92a090-7485-4168-aea7-e30cd09897ce")
-		)
-		(pin "4"
-			(uuid "8c1a41b5-823a-4208-b257-618ec5f69fba")
-		)
-		(pin "6"
-			(uuid "9817300b-5b3d-4d37-8ae3-23da525b8605")
-		)
-		(pin "1"
-			(uuid "996c12c4-f1e6-4705-90ee-3b8d0fb54f10")
-		)
-		(pin "3"
-			(uuid "2acbaeaf-06ed-4cef-b396-25c03d6b3601")
-		)
-		(pin "2"
-			(uuid "08e8fc74-ded7-42eb-a484-5216030e80fc")
-		)
-		(instances
-			(project "K75"
-				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED78")
+					(reference "LED41")
 					(unit 1)
 				)
 			)
@@ -5552,7 +5697,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 247.65 74.93 0)
+		(at 262.89 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5562,7 +5707,7 @@
 		(dnp no)
 		(uuid "3739c966-7522-4cd8-bb46-f06a645d3d45")
 		(property "Reference" "#PWR089"
-			(at 247.65 78.74 0)
+			(at 262.89 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5573,7 +5718,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 250.19 75.692 0)
+			(at 265.43 75.692 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5583,7 +5728,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 74.93 0)
+			(at 262.89 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5594,7 +5739,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 74.93 0)
+			(at 262.89 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5605,7 +5750,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 247.65 74.93 0)
+			(at 262.89 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6148,7 +6293,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3e86da98-f6ca-400d-b6a2-e6bbdf2ff255")
-		(property "Reference" "LED29"
+		(property "Reference" "LED30"
 			(at 229.616 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6256,7 +6401,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED29")
+					(reference "LED30")
 					(unit 1)
 				)
 			)
@@ -6427,7 +6572,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ffcc604-fb94-47c9-bc67-fa205dfb1288")
-		(property "Reference" "LED17"
+		(property "Reference" "LED18"
 			(at 46.736 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6535,7 +6680,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED17")
+					(reference "LED18")
 					(unit 1)
 				)
 			)
@@ -6860,7 +7005,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "464194dc-907b-4e66-bb91-0a0194b910f0")
-		(property "Reference" "LED69"
+		(property "Reference" "LED70"
 			(at 168.656 132.334 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6968,7 +7113,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED69")
+					(reference "LED70")
 					(unit 1)
 				)
 			)
@@ -7418,7 +7563,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4d0f2251-300d-4262-9d38-069e1bcfc511")
-		(property "Reference" "LED26"
+		(property "Reference" "LED27"
 			(at 183.896 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7526,7 +7671,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED26")
+					(reference "LED27")
 					(unit 1)
 				)
 			)
@@ -7620,7 +7765,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4d69db6b-e46f-4d36-b482-b524e6936d3b")
-		(property "Reference" "LED20"
+		(property "Reference" "LED21"
 			(at 92.456 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7728,7 +7873,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED20")
+					(reference "LED21")
 					(unit 1)
 				)
 			)
@@ -7976,7 +8121,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "50f016f8-7e7e-41cd-8300-0a45604c86cf")
-		(property "Reference" "LED23"
+		(property "Reference" "LED24"
 			(at 138.176 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8084,7 +8229,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED23")
+					(reference "LED24")
 					(unit 1)
 				)
 			)
@@ -8246,6 +8391,131 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:SK6812MINIRGBW-WS-P6-A")
+		(at 262.89 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "560b3709-63aa-4fec-bdbc-2b4f983010d8")
+		(property "Reference" "LED16"
+			(at 260.096 39.624 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6812MINIRGBW-WS-P6-A"
+			(at 262.89 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
+			(at 262.89 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C7423106.pdf"
+			(at 262.89 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 262.89 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "OPSCO(欧思科)"
+			(at 262.89 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SK6812MINIRGBW-WS-P6-A"
+			(at 262.89 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C7423106"
+			(at 262.89 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "deb35e77-ce12-4e89-9265-8d45f779ad71")
+		)
+		(pin "4"
+			(uuid "2d8413a0-6399-4024-8502-06ffe695c340")
+		)
+		(pin "6"
+			(uuid "357882c8-e09d-4613-a1d1-66327613b59b")
+		)
+		(pin "1"
+			(uuid "f16fa0c3-6760-424a-a15d-88ba22f0e3a2")
+		)
+		(pin "3"
+			(uuid "06e30f69-0fd1-4413-9aa5-5467ce00d740")
+		)
+		(pin "2"
+			(uuid "e50f1e56-cfc9-4bf9-9ae8-968d53973a7e")
+		)
+		(instances
+			(project "K75"
+				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
+					(reference "LED16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:SK6812MINIRGBW-WS-P6-A")
 		(at 125.73 82.55 0)
 		(unit 1)
 		(body_style 1)
@@ -8255,7 +8525,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "569a156f-42a7-4de3-b25e-7bdd8c87f386")
-		(property "Reference" "LED37"
+		(property "Reference" "LED38"
 			(at 122.936 86.614 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8363,84 +8633,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 110.49 143.51 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5703a2aa-62e2-485d-8a1b-36bbad9ce866")
-		(property "Reference" "#PWR0155"
-			(at 110.49 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 113.03 144.272 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 110.49 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 110.49 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 110.49 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "546e1e10-b72b-4df5-8111-d4096daa8f2a")
-		)
-		(instances
-			(project "K75"
-				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "#PWR0155")
+					(reference "LED38")
 					(unit 1)
 				)
 			)
@@ -8582,7 +8775,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5866925d-981e-495e-8eb1-9d617ebe73cb")
-		(property "Reference" "LED36"
+		(property "Reference" "LED37"
 			(at 107.696 86.614 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8690,7 +8883,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED36")
+					(reference "LED37")
 					(unit 1)
 				)
 			)
@@ -9217,7 +9410,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "600ba57e-786a-40f5-97cc-4353f3176741")
-		(property "Reference" "LED21"
+		(property "Reference" "LED22"
 			(at 107.696 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9325,7 +9518,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED21")
+					(reference "LED22")
 					(unit 1)
 				)
 			)
@@ -9650,7 +9843,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "645fbf71-aa8c-4e06-b7c9-52c122e7bb09")
-		(property "Reference" "LED33"
+		(property "Reference" "LED34"
 			(at 61.976 86.614 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9758,7 +9951,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED33")
+					(reference "LED34")
 					(unit 1)
 				)
 			)
@@ -9852,7 +10045,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "65a9b152-6996-4712-9c24-a404bda547f0")
-		(property "Reference" "LED66"
+		(property "Reference" "LED67"
 			(at 122.936 132.334 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9960,7 +10153,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED66")
+					(reference "LED67")
 					(unit 1)
 				)
 			)
@@ -10045,7 +10238,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 247.65 113.03 0)
+		(at 262.89 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10055,7 +10248,7 @@
 		(dnp no)
 		(uuid "68e7e501-8597-46d9-aa36-70dcde4cc873")
 		(property "Reference" "#PWR0120"
-			(at 247.65 119.38 0)
+			(at 262.89 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10066,7 +10259,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 250.444 112.268 0)
+			(at 265.684 112.268 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10076,7 +10269,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 113.03 0)
+			(at 262.89 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10087,7 +10280,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 113.03 0)
+			(at 262.89 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10098,7 +10291,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 247.65 113.03 0)
+			(at 262.89 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10353,6 +10546,131 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:SK6812MINIRGBW-WS-P6-A")
+		(at 232.41 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6a8b9d8c-c217-4718-9114-36027a6bc94a")
+		(property "Reference" "LED74"
+			(at 229.616 132.334 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6812MINIRGBW-WS-P6-A"
+			(at 232.41 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
+			(at 232.41 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C7423106.pdf"
+			(at 232.41 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 232.41 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "OPSCO(欧思科)"
+			(at 232.41 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SK6812MINIRGBW-WS-P6-A"
+			(at 232.41 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C7423106"
+			(at 232.41 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "1d1b40a0-f758-49d7-b4d5-ce6669fd9558")
+		)
+		(pin "4"
+			(uuid "c40e2679-c39d-41c1-b07d-20d08e256dc9")
+		)
+		(pin "6"
+			(uuid "1ac1bd86-addf-4e12-b7dd-a0df8368b509")
+		)
+		(pin "1"
+			(uuid "afbc3d55-48f3-41a6-acd6-0d461ef3944f")
+		)
+		(pin "3"
+			(uuid "e466bade-ba23-4597-b0e6-5d4cc7791caa")
+		)
+		(pin "2"
+			(uuid "767ef490-24a4-4aa3-a365-6f247202335d")
+		)
+		(instances
+			(project "K75"
+				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
+					(reference "LED74")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:SK6812MINIRGBW-WS-P6-A")
 		(at 186.69 105.41 0)
 		(unit 1)
 		(body_style 1)
@@ -10362,7 +10680,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6b6ad515-d780-440a-9761-6cedcbe828ac")
-		(property "Reference" "LED56"
+		(property "Reference" "LED57"
 			(at 183.896 109.474 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10470,7 +10788,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED56")
+					(reference "LED57")
 					(unit 1)
 				)
 			)
@@ -10487,7 +10805,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6b90dbe0-19fe-41cf-aea1-8748c762d38b")
-		(property "Reference" "LED18"
+		(property "Reference" "LED19"
 			(at 61.976 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10595,7 +10913,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED18")
+					(reference "LED19")
 					(unit 1)
 				)
 			)
@@ -10968,7 +11286,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6fd1b784-03ae-4c78-9de3-af0c3b660e1d")
-		(property "Reference" "LED51"
+		(property "Reference" "LED52"
 			(at 107.696 109.474 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11076,7 +11394,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED51")
+					(reference "LED52")
 					(unit 1)
 				)
 			)
@@ -11295,7 +11613,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "725b9e2e-a01a-41b8-8808-c09906ad22ac")
-		(property "Reference" "LED48"
+		(property "Reference" "LED49"
 			(at 61.976 109.474 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11403,132 +11721,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED48")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "easyeda2kicad:SK6812MINIRGBW-WS-P6-A")
-		(at 80.01 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "740ea43d-2596-4591-9be8-2ea49e10093f")
-		(property "Reference" "LED76"
-			(at 77.216 155.194 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SK6812MINIRGBW-WS-P6-A"
-			(at 80.01 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
-			(at 80.01 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C7423106.pdf"
-			(at 80.01 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 80.01 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "OPSCO(欧思科)"
-			(at 80.01 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SK6812MINIRGBW-WS-P6-A"
-			(at 80.01 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C7423106"
-			(at 80.01 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "bc043c39-e0d5-4bcd-813f-6ac7909854c3")
-		)
-		(pin "4"
-			(uuid "9b4cb439-12a2-4fd0-bd8d-8ce8059305f4")
-		)
-		(pin "6"
-			(uuid "e6d05fba-2acd-4bcc-b75c-840d6ad203e9")
-		)
-		(pin "1"
-			(uuid "3fd40f40-3b42-4959-a40d-b5ccf1a7669e")
-		)
-		(pin "3"
-			(uuid "411d9d0f-3aac-4cc6-a6d7-ee89bd1cc9f5")
-		)
-		(pin "2"
-			(uuid "acd2f813-1648-462e-abd0-741f028f5f93")
-		)
-		(instances
-			(project "K75"
-				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED76")
+					(reference "LED49")
 					(unit 1)
 				)
 			)
@@ -11930,7 +12123,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7984c520-b5d0-4c1f-83bb-b09615bc63a2")
-		(property "Reference" "LED61"
+		(property "Reference" "LED62"
 			(at 46.736 132.334 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12038,7 +12231,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED61")
+					(reference "LED62")
 					(unit 1)
 				)
 			)
@@ -12132,7 +12325,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7a16b471-8bc3-4e35-9042-568756fd1e0c")
-		(property "Reference" "LED60"
+		(property "Reference" "LED61"
 			(at 31.496 132.334 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12240,7 +12433,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED60")
+					(reference "LED61")
 					(unit 1)
 				)
 			)
@@ -12382,7 +12575,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c18ea0b-3152-41ec-b51d-a0ee5ed4a7d2")
-		(property "Reference" "LED28"
+		(property "Reference" "LED29"
 			(at 214.376 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12490,7 +12683,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED28")
+					(reference "LED29")
 					(unit 1)
 				)
 			)
@@ -12854,7 +13047,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 34.29 44.45 0)
+		(at 34.29 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12864,7 +13057,7 @@
 		(dnp no)
 		(uuid "816e972d-769c-47db-9f33-ddb84bcb0e64")
 		(property "Reference" "#PWR0197"
-			(at 34.29 50.8 0)
+			(at 34.29 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12875,7 +13068,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 37.084 43.688 0)
+			(at 37.084 42.418 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12885,7 +13078,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 34.29 44.45 0)
+			(at 34.29 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12896,7 +13089,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 34.29 44.45 0)
+			(at 34.29 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12907,7 +13100,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 34.29 44.45 0)
+			(at 34.29 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13296,7 +13489,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88937dff-2596-42aa-8feb-25ccfcf4fb8e")
-		(property "Reference" "LED74"
+		(property "Reference" "LED76"
 			(at 46.736 155.194 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13404,7 +13597,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED74")
+					(reference "LED76")
 					(unit 1)
 				)
 			)
@@ -13575,7 +13768,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9125a6e8-305b-4863-976f-686935d46655")
-		(property "Reference" "LED58"
+		(property "Reference" "LED59"
 			(at 214.376 109.474 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13683,7 +13876,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED58")
+					(reference "LED59")
 					(unit 1)
 				)
 			)
@@ -13691,7 +13884,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 247.65 52.07 0)
+		(at 262.89 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13701,7 +13894,7 @@
 		(dnp no)
 		(uuid "92d19654-a2de-4894-bfc5-e359fa692527")
 		(property "Reference" "#PWR059"
-			(at 247.65 55.88 0)
+			(at 262.89 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13712,7 +13905,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 250.19 52.832 0)
+			(at 265.43 52.832 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13722,7 +13915,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 52.07 0)
+			(at 262.89 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13733,7 +13926,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 52.07 0)
+			(at 262.89 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13744,7 +13937,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 247.65 52.07 0)
+			(at 262.89 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13979,7 +14172,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94a7420c-73ff-4e40-95b7-27b9dbee3243")
-		(property "Reference" "LED38"
+		(property "Reference" "LED39"
 			(at 138.176 86.614 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14087,7 +14280,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED38")
+					(reference "LED39")
 					(unit 1)
 				)
 			)
@@ -14258,7 +14451,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "96f235e8-bfef-4671-b967-fec67ae16bb2")
-		(property "Reference" "LED55"
+		(property "Reference" "LED56"
 			(at 168.656 109.474 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14366,7 +14559,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED55")
+					(reference "LED56")
 					(unit 1)
 				)
 			)
@@ -14383,7 +14576,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "97a2de2d-9f87-43df-8139-3fbadee2e9c7")
-		(property "Reference" "LED49"
+		(property "Reference" "LED50"
 			(at 77.216 109.474 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14491,7 +14684,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED49")
+					(reference "LED50")
 					(unit 1)
 				)
 			)
@@ -15018,7 +15211,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9cd48329-05ef-47fd-81f0-08008bfd1841")
-		(property "Reference" "LED35"
+		(property "Reference" "LED36"
 			(at 92.456 86.614 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15126,7 +15319,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED35")
+					(reference "LED36")
 					(unit 1)
 				)
 			)
@@ -15143,7 +15336,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9dc26dde-34b8-4c88-890c-5ce4b150a178")
-		(property "Reference" "LED42"
+		(property "Reference" "LED43"
 			(at 199.136 86.614 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15251,7 +15444,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED42")
+					(reference "LED43")
 					(unit 1)
 				)
 			)
@@ -15778,7 +15971,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a65333ad-b803-4135-93cd-eff3c36e7565")
-		(property "Reference" "LED27"
+		(property "Reference" "LED28"
 			(at 199.136 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15886,7 +16079,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED27")
+					(reference "LED28")
 					(unit 1)
 				)
 			)
@@ -15903,7 +16096,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a6a147d5-f8d3-48f7-86e8-d77c0e7dcb66")
-		(property "Reference" "LED41"
+		(property "Reference" "LED42"
 			(at 183.896 86.614 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16011,7 +16204,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED41")
+					(reference "LED42")
 					(unit 1)
 				)
 			)
@@ -16089,6 +16282,83 @@
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
 					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 262.89 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a849bac8-b3f5-47e4-be1a-740016d5cebd")
+		(property "Reference" "#PWR0155"
+			(at 262.89 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 265.43 28.702 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 262.89 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 262.89 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "61b3a197-a64f-4bd0-9999-a4604a978657")
+		)
+		(instances
+			(project "K75"
+				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
+					(reference "#PWR0155")
 					(unit 1)
 				)
 			)
@@ -16769,7 +17039,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b1e90833-deee-4374-a22b-00528a39d9f9")
-		(property "Reference" "LED32"
+		(property "Reference" "LED33"
 			(at 46.736 86.614 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16877,7 +17147,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED32")
+					(reference "LED33")
 					(unit 1)
 				)
 			)
@@ -16894,7 +17164,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b210deec-ac89-4134-ab7a-3fb8c58bbb7d")
-		(property "Reference" "LED63"
+		(property "Reference" "LED64"
 			(at 77.216 132.334 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17002,7 +17272,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED63")
+					(reference "LED64")
 					(unit 1)
 				)
 			)
@@ -17173,7 +17443,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b2d5552a-5ebd-4d47-b041-084d407f8dfd")
-		(property "Reference" "LED67"
+		(property "Reference" "LED68"
 			(at 138.176 132.334 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17281,7 +17551,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED67")
+					(reference "LED68")
 					(unit 1)
 				)
 			)
@@ -17423,7 +17693,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b5ca25a0-2abb-4ce8-82df-6bea0020e228")
-		(property "Reference" "LED77"
+		(property "Reference" "LED78"
 			(at 92.456 155.194 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17531,7 +17801,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED77")
+					(reference "LED78")
 					(unit 1)
 				)
 			)
@@ -17847,7 +18117,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 247.65 90.17 0)
+		(at 262.89 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17857,7 +18127,7 @@
 		(dnp no)
 		(uuid "b75e0f78-b732-444e-b479-98cc7e44932e")
 		(property "Reference" "#PWR090"
-			(at 247.65 96.52 0)
+			(at 262.89 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17868,7 +18138,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 250.444 89.408 0)
+			(at 265.684 89.408 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17878,7 +18148,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 90.17 0)
+			(at 262.89 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17889,7 +18159,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 90.17 0)
+			(at 262.89 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17900,7 +18170,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 247.65 90.17 0)
+			(at 262.89 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18587,83 +18857,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 80.01 143.51 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c6fa0306-a7bd-4b6a-9398-0a06f8b67f38")
-		(property "Reference" "#PWR0151"
-			(at 80.01 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 82.55 144.272 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 80.01 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 80.01 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 80.01 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e4e21e24-4f60-4593-9eec-789d842c1f5e")
-		)
-		(instances
-			(project "K75"
-				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "#PWR0151")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "easyeda2kicad:SK6812MINIRGBW-WS-P6-A")
 		(at 64.77 35.56 0)
 		(unit 1)
@@ -18924,7 +19117,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cb70fba8-1f9a-47c7-9e7d-7d0be7b37266")
-		(property "Reference" "LED52"
+		(property "Reference" "LED53"
 			(at 122.936 109.474 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19032,7 +19225,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED52")
+					(reference "LED53")
 					(unit 1)
 				)
 			)
@@ -19425,83 +19618,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 80.01 158.75 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d2670dfa-0268-4ddf-8fca-33f476571900")
-		(property "Reference" "#PWR0152"
-			(at 80.01 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 82.804 157.988 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 80.01 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 80.01 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 80.01 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7a480a22-28b6-4ac5-af61-bc9e7824962e")
-		)
-		(instances
-			(project "K75"
-				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "#PWR0152")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 140.97 67.31 0)
 		(unit 1)
 		(body_style 1)
@@ -19588,7 +19704,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d3cbd065-f848-4651-88f0-15d65b49c0a5")
-		(property "Reference" "LED54"
+		(property "Reference" "LED55"
 			(at 153.416 109.474 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19696,7 +19812,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED54")
+					(reference "LED55")
 					(unit 1)
 				)
 			)
@@ -19944,7 +20060,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4c48950-7624-463b-8428-a8791c59aa61")
-		(property "Reference" "LED57"
+		(property "Reference" "LED58"
 			(at 199.136 109.474 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20052,7 +20168,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED57")
+					(reference "LED58")
 					(unit 1)
 				)
 			)
@@ -20368,7 +20484,7 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:SK6812MINIRGBW-WS-P6-A")
-		(at 247.65 105.41 0)
+		(at 262.89 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20377,8 +20493,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d78db3fe-2a3d-4217-8e3e-b39d5a008d83")
-		(property "Reference" "LED59"
-			(at 244.856 109.474 0)
+		(property "Reference" "LED60"
+			(at 260.096 109.474 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20388,7 +20504,7 @@
 			)
 		)
 		(property "Value" "SK6812MINIRGBW-WS-P6-A"
-			(at 247.65 97.79 0)
+			(at 262.89 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20399,7 +20515,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
-			(at 247.65 115.57 0)
+			(at 262.89 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20410,7 +20526,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C7423106.pdf"
-			(at 247.65 118.11 0)
+			(at 262.89 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20421,7 +20537,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 247.65 105.41 0)
+			(at 262.89 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20432,7 +20548,7 @@
 			)
 		)
 		(property "Manufacturer" "OPSCO(欧思科)"
-			(at 247.65 120.65 0)
+			(at 262.89 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20443,7 +20559,7 @@
 			)
 		)
 		(property "MPN" "SK6812MINIRGBW-WS-P6-A"
-			(at 247.65 123.19 0)
+			(at 262.89 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20454,7 +20570,7 @@
 			)
 		)
 		(property "LCSC Part" "C7423106"
-			(at 247.65 125.73 0)
+			(at 262.89 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20485,7 +20601,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED59")
+					(reference "LED60")
 					(unit 1)
 				)
 			)
@@ -20810,7 +20926,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df491198-9bf7-4208-b9c8-e4547284c33b")
-		(property "Reference" "LED70"
+		(property "Reference" "LED71"
 			(at 183.896 132.334 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20918,7 +21034,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED70")
+					(reference "LED71")
 					(unit 1)
 				)
 			)
@@ -21060,7 +21176,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e0ad87c1-6249-498a-829b-8c6978970b24")
-		(property "Reference" "LED68"
+		(property "Reference" "LED69"
 			(at 153.416 132.334 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21168,7 +21284,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED68")
+					(reference "LED69")
 					(unit 1)
 				)
 			)
@@ -21185,7 +21301,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e0e87413-8b81-499a-96e9-1e25bb16d661")
-		(property "Reference" "LED43"
+		(property "Reference" "LED44"
 			(at 214.376 86.614 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21293,7 +21409,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED43")
+					(reference "LED44")
 					(unit 1)
 				)
 			)
@@ -21387,7 +21503,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e2b0d052-b0aa-4996-b969-e8b62e4d7f58")
-		(property "Reference" "LED72"
+		(property "Reference" "LED73"
 			(at 214.376 132.334 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21495,7 +21611,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED72")
+					(reference "LED73")
 					(unit 1)
 				)
 			)
@@ -21589,7 +21705,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e52abd8e-93dd-409d-9b44-5ff7100516e2")
-		(property "Reference" "LED73"
+		(property "Reference" "LED75"
 			(at 31.496 155.194 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21697,7 +21813,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED73")
+					(reference "LED75")
 					(unit 1)
 				)
 			)
@@ -22070,7 +22186,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e7233f63-46a9-4f5e-9c1c-70cb50bb41a1")
-		(property "Reference" "LED31"
+		(property "Reference" "LED32"
 			(at 31.496 86.614 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22178,7 +22294,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED31")
+					(reference "LED32")
 					(unit 1)
 				)
 			)
@@ -22503,7 +22619,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ea28574d-9654-4410-8fc9-8a41ffcf857b")
-		(property "Reference" "LED46"
+		(property "Reference" "LED47"
 			(at 31.496 109.474 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22611,7 +22727,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED46")
+					(reference "LED47")
 					(unit 1)
 				)
 			)
@@ -22782,7 +22898,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec291c3e-a626-447b-b400-526a456cb8b3")
-		(property "Reference" "LED19"
+		(property "Reference" "LED20"
 			(at 77.216 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22890,7 +23006,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED19")
+					(reference "LED20")
 					(unit 1)
 				)
 			)
@@ -23052,7 +23168,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 247.65 97.79 0)
+		(at 262.89 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23062,7 +23178,7 @@
 		(dnp no)
 		(uuid "edf46043-3958-460e-bbcd-bae9fa9f3e4f")
 		(property "Reference" "#PWR0119"
-			(at 247.65 101.6 0)
+			(at 262.89 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23073,7 +23189,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 250.19 98.552 0)
+			(at 265.43 98.552 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23083,7 +23199,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 97.79 0)
+			(at 262.89 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23094,7 +23210,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 97.79 0)
+			(at 262.89 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23105,7 +23221,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 247.65 97.79 0)
+			(at 262.89 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23138,7 +23254,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f053f276-46cf-4f48-9d48-475d006115ec")
-		(property "Reference" "LED44"
+		(property "Reference" "LED45"
 			(at 229.616 86.614 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23246,7 +23362,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED44")
+					(reference "LED45")
 					(unit 1)
 				)
 			)
@@ -23254,7 +23370,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 247.65 67.31 0)
+		(at 262.89 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23264,7 +23380,7 @@
 		(dnp no)
 		(uuid "f43743c9-95f5-481d-bc3b-5873c8cd0d41")
 		(property "Reference" "#PWR060"
-			(at 247.65 73.66 0)
+			(at 262.89 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23275,7 +23391,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 250.444 66.548 0)
+			(at 265.684 66.548 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23285,7 +23401,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 67.31 0)
+			(at 262.89 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23296,7 +23412,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 67.31 0)
+			(at 262.89 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23307,7 +23423,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 247.65 67.31 0)
+			(at 262.89 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23485,7 +23601,7 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:SK6812MINIRGBW-WS-P6-A")
-		(at 247.65 82.55 0)
+		(at 262.89 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23494,8 +23610,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f5bb126a-46c6-4c63-bb5f-3f7df4bab378")
-		(property "Reference" "LED45"
-			(at 244.856 86.614 0)
+		(property "Reference" "LED46"
+			(at 260.096 86.614 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23505,7 +23621,7 @@
 			)
 		)
 		(property "Value" "SK6812MINIRGBW-WS-P6-A"
-			(at 247.65 74.93 0)
+			(at 262.89 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23516,7 +23632,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A"
-			(at 247.65 92.71 0)
+			(at 262.89 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23527,7 +23643,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C7423106.pdf"
-			(at 247.65 95.25 0)
+			(at 262.89 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23538,7 +23654,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 247.65 82.55 0)
+			(at 262.89 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23549,7 +23665,7 @@
 			)
 		)
 		(property "Manufacturer" "OPSCO(欧思科)"
-			(at 247.65 97.79 0)
+			(at 262.89 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23560,7 +23676,7 @@
 			)
 		)
 		(property "MPN" "SK6812MINIRGBW-WS-P6-A"
-			(at 247.65 100.33 0)
+			(at 262.89 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23571,7 +23687,7 @@
 			)
 		)
 		(property "LCSC Part" "C7423106"
-			(at 247.65 102.87 0)
+			(at 262.89 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23602,7 +23718,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED45")
+					(reference "LED46")
 					(unit 1)
 				)
 			)
@@ -23696,7 +23812,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7478152-a88e-426d-9928-06bfec56890c")
-		(property "Reference" "LED71"
+		(property "Reference" "LED72"
 			(at 199.136 132.334 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23804,7 +23920,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED71")
+					(reference "LED72")
 					(unit 1)
 				)
 			)
@@ -23936,83 +24052,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 110.49 158.75 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f82dfd76-6034-43c2-a5ef-c3359379ef9c")
-		(property "Reference" "#PWR0156"
-			(at 110.49 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 113.284 157.988 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 110.49 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 110.49 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 110.49 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e2142441-42e2-4113-a205-a7803de09bfb")
-		)
-		(instances
-			(project "K75"
-				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "#PWR0156")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "easyeda2kicad:SK6812MINIRGBW-WS-P6-A")
 		(at 110.49 128.27 0)
 		(unit 1)
@@ -24023,7 +24062,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f8c56c69-baa9-4b29-8d2b-3c7900651676")
-		(property "Reference" "LED65"
+		(property "Reference" "LED66"
 			(at 107.696 132.334 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24131,7 +24170,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED65")
+					(reference "LED66")
 					(unit 1)
 				)
 			)
@@ -24456,7 +24495,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fb68d153-fbcf-4065-9d17-cb68da80ee4b")
-		(property "Reference" "LED50"
+		(property "Reference" "LED51"
 			(at 92.456 109.474 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24564,7 +24603,7 @@
 		(instances
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7/4fc70cff-b2a1-49a1-afd1-e240d9999a25"
-					(reference "LED50")
+					(reference "LED51")
 					(unit 1)
 				)
 			)

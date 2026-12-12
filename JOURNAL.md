@@ -3,7 +3,7 @@ title: "K75 Keyboard"
 github: "https://github.com/Cherrytree56567/K75"
 description: "A simple RGB Keyboard with opensource QMK firmware with hotswap switches."
 created_at: "2026-12-08"
-total_time: "4h 49m"
+total_time: "7h 31m"
 ---
 
 # December 8, 2026: Schematic - Made the Switches + Diodes
@@ -92,3 +92,13 @@ So, I started on the pcb side, and as I was importing everything into the PCB sh
 Timelapse: https://lapse.hackclub.com/timelapse/QI8BWSBI6tzX
 
 **Total time spent: 1h 48m**
+
+# December 12, 2026: PCB - Routing the LEDs - Part 1
+<!-- fabricate:entry 6027 -->
+
+Ok, so routing those LEDs took waaay too long. Also, near the start, I realised that the layout is sorta off, so I just asked claude what the best layout was, and it said that I should use 16U since mine is basically just a 75% keyboard. So I had to add an ins key and move the fn key all the way to the right (cursed, yes I know), but at least there is an fn key. I also had to add stabilisers and stuff. Then I got to routing the leds. I started by routing the ledout and 5V, and the gnd to each other. Then I later realised, that I dont need to route GND, since I'm going to use copper zones anyway, so I removed all those vias and stuff, and it became a lot easier. Im only done with the first two currently but Ill hopefully finish that off tomorrow.
+![](https://fabricate.hackclub-assets.com/88ad996bd6e407da37e027cee27ad608f29fe57e937e4c10e22b01e6376540f5/image-png/image.png)
+
+Timelapse: https://lapse.hackclub.com/timelapse/bcmS3_38kOyg
+
+**Total time spent: 2h 42m**
