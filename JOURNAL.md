@@ -3,7 +3,7 @@ title: "K75 Keyboard"
 github: "https://github.com/Cherrytree56567/K75"
 description: "A simple RGB Keyboard with opensource QMK firmware with hotswap switches."
 created_at: "2026-12-08"
-total_time: "7h 31m"
+total_time: "10h 43m"
 ---
 
 # December 8, 2026: Schematic - Made the Switches + Diodes
@@ -102,3 +102,33 @@ Ok, so routing those LEDs took waaay too long. Also, near the start, I realised 
 Timelapse: https://lapse.hackclub.com/timelapse/bcmS3_38kOyg
 
 **Total time spent: 2h 42m**
+
+# December 13, 2026: PCB - Routing the LEDs - Part 2
+<!-- fabricate:entry 6127 -->
+
+## RP2040 Current Detection
+So I was doing some research, and I found out that you could do current detection directly via the RP2040 instead of using a separate chip which would complicate things too much. The issue was that there were no tutorials or docs or any projs (that I could find) that did this. I had to just rely on Claude since it was able to find docs and stuff. I did finally figure out how to do it, but it took waay too long.
+![](https://fabricate.hackclub-assets.com/0c9c9a5430e4c0771be49c699401db43f13c00e46207a67f6c55b35f0660f14d/image-png/image.png)
+
+## Fixing the LED Sheet
+I decided to give my schematic to claude to double check, since it was better than no checking (even if I dont trust claude to help) and it told me that I needed a 10uF capacitor between each 5V pin for each LED. I didn't believe it at first, but then it showed me some other projects on Blueprint which did do that, so I pretty much just copied them. I also realised that I needed a chip to convert 3V data to 5V, so I had to copy it from those keyboard projs as well.
+![](https://fabricate.hackclub-assets.com/c5d972fb643a50bfceb849e7ef4e5a70912e8a73186478e8116dc4ad7c0965d1/image-png/image.png)
+
+It turns out, that the data converter thing needs 5 different symbols (idk why), for GND and 5V and stuff. And it also needs a 330ohm resistor btw.
+
+![](https://fabricate.hackclub-assets.com/59939d131e5459291ee6dd1dfa2305b1205f5a1df0bd01635ff9bbd4083a393e/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/30af199ffeaffa29085fcf4969ed1ecd7851a34faf7adc13eb556f5481ee7a35/image-png/image.png)
+
+## Adding proper 5V power
+After figuring out all that data conversion stuff, which took me waaay too long, I realised that I also needed a proper 5V decoupling thing, so I added a 10uF capacitor and a polyfuse in case the leds take up too much current. This part also took me waay too long.
+
+![](https://fabricate.hackclub-assets.com/168a7566f43ce09c0fcd9562adc417101dc469030c71f4c300a28c242d9ab6df/image-png/image.png)
+
+## Routing capacitors + leds
+After all that, I had to place and route the capacitors (this took like half the time) as well as the leds. I did tidy it up a bit and move the labels around so you can see them instead of just having them cut off by something else. I also changed some footprints that were too small, and I had to rearrange the capacitors in the schematic since they were in the wrong place and it would've been confusing to just leave them there. There isn't much to say here since it was pretty repetitive.
+
+![](https://fabricate.hackclub-assets.com/4e2064960d8a67167acb9872e505f3158d715297468801bffdde0e3d74e20058/image-png/image.png)
+
+Timelapse: https://lapse.hackclub.com/timelapse/Xa2x9cv1F_-Z
+
+**Total time spent: 3h 12m**
