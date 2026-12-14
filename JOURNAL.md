@@ -3,7 +3,7 @@ title: "K75 Keyboard"
 github: "https://github.com/Cherrytree56567/K75"
 description: "A simple RGB Keyboard with opensource QMK firmware with hotswap switches."
 created_at: "2026-12-08"
-total_time: "10h 43m"
+total_time: "16h 1m"
 ---
 
 # December 8, 2026: Schematic - Made the Switches + Diodes
@@ -132,3 +132,23 @@ After all that, I had to place and route the capacitors (this took like half the
 Timelapse: https://lapse.hackclub.com/timelapse/Xa2x9cv1F_-Z
 
 **Total time spent: 3h 12m**
+
+# December 14, 2026: PCB - Finished PCB
+<!-- fabricate:entry 6239 -->
+
+Ok, so routing and placing those devboard components too waaay too long.
+
+## Placing components
+So I decided to start by placing the Type-C port on the very left and then take all the caps and resistors attached to the type-c port and place them near the type-c port. I also had a look at the Forge Docs, which told me to place the LDO's close to the Type-C port and the flash and crystal as close as possible to the RP2040 and to avoid using vias in the flash chip. Placing the components wasn't too bad, but I ended up moving them around anyway during the routing part since they weren't in the best position. Although you wouldnt know what the best position would be, if you were just placing it.
+
+![](https://fabricate.hackclub-assets.com/358e05d19df6c37ee2477dca0da96f51ffd36ac759da06ff7f75ba3d097588e7/image-png/image.png)
+
+## Routing Components
+Routing those components was waay too difficult, and it took way long that I thought it would take. Before routing, I noticed that kicad had some warning about some pins not being used, and it allowed me to connect those to some other random pins (which probably shouldnt be connected) that weren't assigned, so I decided to just replace the symbol to a 16P type-c port instead of a 14P one, and it seemed to fix it. I think those extra ones were SBU1 and SBU 2 which are supposed to handle more complex things like DP and stuff. It took me quite a few tries of re-arranging before I got the perfect flash chip routing layout. The crystal was much easier however and I only moved it a couple of times to make space for other things. I left all the GND pads along, and just expected them to be connected when I do a filled zone, but I ended up a like 100 errors. Turns out, I need to have a via for each filled zone island. So I decided to add one for each, and all the errors went away, but putting those vias took a long time. I also added some rounded corners and some mounting holes, which I took from my old pcb design. Anyway, this is what I ended up with.
+
+![](https://fabricate.hackclub-assets.com/8f9c202cb095374abf0715f9e17239c644319a88eda4cc3da74b21780ef44924/image-png/image.png)
+
+Timelapse: https://lapse.hackclub.com/timelapse/Zha_a6sfj5tt
+Timelapse: https://lapse.hackclub.com/timelapse/J20Wo8M9mKha
+
+**Total time spent: 5h 18m**

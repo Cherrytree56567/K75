@@ -12,7 +12,7 @@
 		(comment 1 "A simple RGB Keyboard with open-source QMK firmware with hotswap switches.")
 	)
 	(lib_symbols
-		(symbol "Connector:USB_C_Receptacle_USB2.0_14P"
+		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
 			(pin_names
 				(offset 1.016)
 			)
@@ -31,7 +31,7 @@
 					)
 				)
 			)
-			(property "Value" "USB_C_Receptacle_USB2.0_14P"
+			(property "Value" "USB_C_Receptacle_USB2.0_16P"
 				(at 0 19.685 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -63,7 +63,7 @@
 					)
 				)
 			)
-			(property "Description" "USB 2.0-only 14P Type-C Receptacle connector"
+			(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -96,7 +96,7 @@
 					)
 				)
 			)
-			(symbol "USB_C_Receptacle_USB2.0_14P_0_0"
+			(symbol "USB_C_Receptacle_USB2.0_16P_0_0"
 				(rectangle
 					(start -0.254 -17.78)
 					(end 0.254 -16.764)
@@ -185,8 +185,30 @@
 						(type none)
 					)
 				)
+				(rectangle
+					(start 10.16 -12.446)
+					(end 9.144 -12.954)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -14.986)
+					(end 9.144 -15.494)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 			)
-			(symbol "USB_C_Receptacle_USB2.0_14P_0_1"
+			(symbol "USB_C_Receptacle_USB2.0_16P_0_1"
 				(rectangle
 					(start -10.16 17.78)
 					(end 10.16 -17.78)
@@ -387,7 +409,7 @@
 					)
 				)
 			)
-			(symbol "USB_C_Receptacle_USB2.0_14P_1_1"
+			(symbol "USB_C_Receptacle_USB2.0_16P_1_1"
 				(pin passive line
 					(at 0 -22.86 90)
 					(length 5.08)
@@ -471,6 +493,24 @@
 						)
 					)
 					(number "A7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -12.7 180)
+					(length 5.08)
+					(name "SBU1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -601,6 +641,24 @@
 						)
 					)
 					(number "B7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -15.24 180)
+					(length 5.08)
+					(name "SBU2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2564,6 +2622,105 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Memory_Flash:W25Q128JVS"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4379,6 +4536,18 @@
 		(uuid "c775bdaa-e8d2-4d17-864d-8ff1f4d6a911")
 	)
 	(rectangle
+		(start 153.67 165.1)
+		(end 175.26 195.58)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d02ade69-8ae3-4cec-a3f8-21e1a49c7f90")
+	)
+	(rectangle
 		(start 107.95 157.48)
 		(end 151.13 194.31)
 		(stroke
@@ -4431,6 +4600,16 @@
 			)
 		)
 		(uuid "25850403-0ce0-43e1-b99f-8dcb1730b7ce")
+	)
+	(text "Mounting Holes"
+		(exclude_from_sim no)
+		(at 162.814 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "308190f1-083f-4cf2-8b5a-27919f7d97e5")
 	)
 	(text "1V1 Decoupling\n"
 		(exclude_from_sim no)
@@ -4805,6 +4984,12 @@
 		(uuid "4aa313c2-be74-40a5-a695-635f08b4056b")
 	)
 	(junction
+		(at 135.89 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4b6e9bec-ceb5-488a-8abc-1600bc23587d")
+	)
+	(junction
 		(at 195.58 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4977,6 +5162,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "72481ca7-c84a-4827-a4e2-a13f96dd2134")
+	)
+	(junction
+		(at 135.89 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "74861380-3628-497d-8c87-03b47d62bdd5")
 	)
 	(junction
 		(at 109.22 24.13)
@@ -5381,12 +5572,6 @@
 		(uuid "cafd9088-c558-4759-90ee-907026bbf802")
 	)
 	(junction
-		(at 135.89 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cb8ea91b-2b1b-44fa-af3e-642216d8d988")
-	)
-	(junction
 		(at 231.14 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5603,16 +5788,14 @@
 		(uuid "f74ed5d7-7c8a-4fc9-8f0c-903fd3d38833")
 	)
 	(junction
-		(at 135.89 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fa0428cf-06dd-474e-a3e1-8c5733ef187d")
-	)
-	(junction
 		(at 45.72 21.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fecc7bea-89a7-4a0f-9042-eff31ed912f5")
+	)
+	(no_connect
+		(at 135.89 106.68)
+		(uuid "15b6cc5a-5f32-419b-980d-3dce5c1130b7")
 	)
 	(no_connect
 		(at 44.45 176.53)
@@ -5641,6 +5824,10 @@
 	(no_connect
 		(at 95.25 161.29)
 		(uuid "862be6c1-0083-413d-8c75-51cb286b8ec4")
+	)
+	(no_connect
+		(at 135.89 109.22)
+		(uuid "f63628ab-a30b-40a9-9f72-f69592d74830")
 	)
 	(wire
 		(pts
@@ -10453,6 +10640,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 116.84 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "01108da6-484f-451a-9fd3-64c5ed82055d")
+		(property "Reference" "#FLG03"
+			(at 116.84 114.935 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 126.492 115.316 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 116.84 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a21a09ae-a635-41d3-910d-fa6c4b05b924")
+		)
+		(instances
+			(project "K75"
+				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "ScottoKeebs:Placeholder_Diode")
 		(at 193.04 52.07 0)
 		(unit 1)
@@ -11184,6 +11448,82 @@
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7"
 					(reference "S10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 157.48 181.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0ea2b3dd-8459-4318-9346-f4b283c9678a")
+		(property "Reference" "H3"
+			(at 160.02 180.3399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 160.02 182.8799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.1mm"
+			(at 157.48 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 157.48 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "K75"
+				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7"
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -13242,124 +13582,6 @@
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7"
 					(reference "S48")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:USB_C_Receptacle_USB2.0_14P")
-		(at 120.65 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2e3003f9-99a8-4327-aad9-df7fe784b0b0")
-		(property "Reference" "J1"
-			(at 112.268 77.978 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "USB_C_Receptacle_USB2.0_14P"
-			(at 124.206 72.644 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
-			(at 124.46 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-			(at 124.46 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "USB 2.0-only 14P Type-C Receptacle connector"
-			(at 120.65 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "SH"
-			(uuid "e8b96938-ddae-4c1c-b3bd-2acf687e3196")
-		)
-		(pin "B12"
-			(uuid "5a0e6d2f-44d1-4086-abea-fea3e3a9f3d2")
-		)
-		(pin "B9"
-			(uuid "d22f1cbd-6890-4f90-97dd-63af472ea651")
-		)
-		(pin "B7"
-			(uuid "2b179a63-8168-415e-a5b5-dcc80e2db890")
-		)
-		(pin "B6"
-			(uuid "beb8fe1a-3a4b-45fc-9b53-793091f2cbe8")
-		)
-		(pin "B5"
-			(uuid "4553fdfc-8c1d-4444-872b-536486c82f8b")
-		)
-		(pin "B4"
-			(uuid "99b4549f-f6b1-40a0-b946-498d5f31efe9")
-		)
-		(pin "A1"
-			(uuid "979021f1-3cd0-417b-8b54-da6fe243dce1")
-		)
-		(pin "A4"
-			(uuid "73c25c1b-7f8a-4fc2-9c9b-9bdd2cf71e46")
-		)
-		(pin "A5"
-			(uuid "6fb9d85e-615d-4493-9661-50848d6425fe")
-		)
-		(pin "A6"
-			(uuid "912b74f5-4454-43e0-b14c-c46f817f5efe")
-		)
-		(pin "B1"
-			(uuid "16a25ce7-7921-493e-9fc5-5c93f3e5c5d1")
-		)
-		(pin "A12"
-			(uuid "08642586-a8b6-4e45-95a2-ade41893ae03")
-		)
-		(pin "A9"
-			(uuid "7b269097-5baf-41e3-b7bc-f627b5a1bce4")
-		)
-		(pin "A7"
-			(uuid "662680bf-1069-4e73-95b0-754935e94a23")
-		)
-		(instances
-			(project "K75"
-				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7"
-					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -15434,7 +15656,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 93.98 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -18366,6 +18588,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 157.48 191.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "768fa6e3-e923-4813-b42d-06ecda0c208c")
+		(property "Reference" "H5"
+			(at 160.02 190.4999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 160.02 193.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.1mm"
+			(at 157.48 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 157.48 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "K75"
+				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7"
+					(reference "H5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 48.26 62.23 0)
 		(unit 1)
@@ -18935,6 +19233,82 @@
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7"
 					(reference "D47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 157.48 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7ef4d41b-f9f6-44bd-992d-c0ce789826e7")
+		(property "Reference" "H4"
+			(at 160.02 185.4199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 160.02 187.9599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.1mm"
+			(at 157.48 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 157.48 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "K75"
+				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7"
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -20149,6 +20523,130 @@
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7"
 					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
+		(at 120.65 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8f607be7-2d88-4beb-bd6c-0582a9260829")
+		(property "Reference" "J2"
+			(at 112.522 77.978 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB_C_Receptacle_USB2.0_16P"
+			(at 125.222 72.898 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+			(at 124.46 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+			(at 124.46 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+			(at 120.65 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B1"
+			(uuid "5848e6b9-df5c-45fb-a426-28ec31dbc5e2")
+		)
+		(pin "B4"
+			(uuid "e0ebd3ee-cc89-4fb4-b4b0-744bd1f6e8f5")
+		)
+		(pin "A12"
+			(uuid "03c512b9-21a0-419d-a196-8588e0eb7b20")
+		)
+		(pin "A9"
+			(uuid "ce11318b-105d-404f-9f58-878fd17a8480")
+		)
+		(pin "A8"
+			(uuid "1a58ee76-3156-4609-a3ce-018d3586f589")
+		)
+		(pin "A7"
+			(uuid "a0fe141f-8894-49e0-8e6b-e4a0a42279e4")
+		)
+		(pin "A6"
+			(uuid "d04aa93a-394b-4c5a-8196-3656fc4dd7c3")
+		)
+		(pin "A5"
+			(uuid "d64aceac-eaf9-4947-b6f8-f7eb4a28f8ec")
+		)
+		(pin "A4"
+			(uuid "adadd6ea-08b1-42ec-90b0-943cc62975f2")
+		)
+		(pin "B12"
+			(uuid "6286c182-eec2-4d4e-bdb4-0513ff185655")
+		)
+		(pin "SH"
+			(uuid "c1db3826-46ee-435c-8777-f4ac1136e7d7")
+		)
+		(pin "A1"
+			(uuid "a31ef993-3e68-4eca-9bf9-c55cbf1070ce")
+		)
+		(pin "B7"
+			(uuid "f1d29b93-684a-41e3-a493-4199d4e0f02d")
+		)
+		(pin "B8"
+			(uuid "aa4adeff-9c52-4023-8f70-7ce75a7f0104")
+		)
+		(pin "B9"
+			(uuid "cc277073-bd1b-4fd1-a2d0-ebf54b8de9c2")
+		)
+		(pin "B5"
+			(uuid "5580ced4-75b1-4d54-9ba6-5c9143f86699")
+		)
+		(pin "B6"
+			(uuid "24b0dee6-e970-4086-a663-94383c928311")
+		)
+		(instances
+			(project "K75"
+				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7"
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -22881,6 +23379,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 157.48 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "abd7ba47-3f19-45d3-bc20-6b2b64e9950d")
+		(property "Reference" "H2"
+			(at 160.02 175.2599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 160.02 177.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.1mm"
+			(at 157.48 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 157.48 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "K75"
+				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 135.89 54.61 0)
 		(unit 1)
@@ -24106,6 +24680,82 @@
 			(project "K75"
 				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7"
 					(reference "D76")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 157.48 171.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b98bc7e5-021f-44c5-bdc6-420f89587459")
+		(property "Reference" "H1"
+			(at 160.02 170.1799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 160.02 172.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.1mm"
+			(at 157.48 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 157.48 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "K75"
+				(path "/957c80d5-5253-4777-a2c9-a2f7819ee8b7"
+					(reference "H1")
 					(unit 1)
 				)
 			)

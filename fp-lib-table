@@ -17,4 +17,5 @@
 	(lib (name "ScottoKeebs_Scotto") (type "KiCad") (uri "${SCOTTOKEEBS_KICAD}/footprints/ScottoKeebs_Scotto.pretty") (options "") (descr ""))
 	(lib (name "ScottoKeebs_Stabilizer") (type "KiCad") (uri "${SCOTTOKEEBS_KICAD}/footprints/ScottoKeebs_Stabilizer.pretty") (options "") (descr ""))
 	(lib (name "KiCad") (type "KiCad") (uri "${KICAD10_FOOTPRINT_DIR}") (options "") (descr ""))
+	(lib (name "HackClub") (type "KiCad") (uri "${SCOTTOKEEBS_KICAD}/footprints/HackClub.pretty") (options "") (descr ""))
 )
