@@ -12406,7 +12406,7 @@
 			(uuid "f8084554-8f95-412c-a4f0-d9964a4728d0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${SCOTTOKEEBS_KICAD}/3dmodels/easyeda2kicad.3dshapes/F1812_L4.5-W3.2-H1.0.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12414,7 +12414,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -28280,7 +28280,7 @@
 			(uuid "98431cbd-8fb5-4852-907d-25adbc4a74c3")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/Library/3dmodels/easyeda2kicad.3dshapes/LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A.step"
+		(model "${SCOTTOKEEBS_KICAD}/3dmodels/easyeda2kicad.3dshapes/LED-SMD_6P-L3.5-W3.5_SK6812MINIRGBW-WS-P6-A.step"
 			(offset
 				(xyz 0 0 0)
 			)
