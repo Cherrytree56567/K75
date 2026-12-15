@@ -3,7 +3,7 @@ title: "K75 Keyboard"
 github: "https://github.com/Cherrytree56567/K75"
 description: "A simple RGB Keyboard with opensource QMK firmware with hotswap switches."
 created_at: "2026-12-08"
-total_time: "16h 1m"
+total_time: "19h 55m"
 ---
 
 # December 8, 2026: Schematic - Made the Switches + Diodes
@@ -152,3 +152,18 @@ Timelapse: https://lapse.hackclub.com/timelapse/Zha_a6sfj5tt
 Timelapse: https://lapse.hackclub.com/timelapse/J20Wo8M9mKha
 
 **Total time spent: 5h 18m**
+
+# December 15, 2026: Cad - Making the Case
+<!-- fabricate:entry 6347 -->
+
+## Finding Parts
+So I had no ideas on what parts to pick for certain components or sections of my pcb, and I was really worried about picking the wrong parts, so I decided to just ask claude for help to find some parts. It wasn't too difficult, but I ended up just putting the LCSC parts on the BOM, and pretty much all I have left was to add prices.
+
+## Making the Case
+Tbh, I really didn't know where to start on making the case, but I decided to just start by importing a 3d model of the pcb into OnShape and make a drawing of it, which I could use in a sketch to create the case. OnShape is not really meant for this type of stuff (I think) because it took me like an hour or so do just import it because I needed to manually remove a ton of lines using Affinity Designer and then use that in OnShape, and even then it was soo laggy. I ended up making a really simple case, and I'm just going to glue the top to the bottom part of the case.
+
+Timelapse: https://lapse.hackclub.com/timelapse/OyfjNKCObPct
+Timelapse: https://lapse.hackclub.com/timelapse/Kfy4gnT2pI47
+Timelapse: https://lapse.hackclub.com/timelapse/1BicjJK6rcdQ
+
+**Total time spent: 3h 54m**
